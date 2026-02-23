@@ -1,0 +1,30 @@
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS, id:dvtdevice-DVTiPhonePlaceholder-iphoneos:placeholder, name:Any iOS Device }
+{ platform:macOS, arch:arm64, variant:Designed for [iPad,iPhone], id:00008132-000269222145001C, name:My Mac }
+{ platform:iOS Simulator, id:dvtdevice-DVTiOSDeviceSimulatorPlaceholder-iphonesimulator:placeholder, name:Any iOS Simulator Device }
+{ platform:iOS Simulator, arch:arm64, id:B0069994-CE29-4B9B-B799-BF2ED0A60853, OS:18.5, name:iPad (A16) }
+{ platform:iOS Simulator, arch:x86_64, id:B0069994-CE29-4B9B-B799-BF2ED0A60853, OS:18.5, name:iPad (A16) }
+{ platform:iOS Simulator, arch:arm64, id:05435336-CB9F-48DD-B9EB-C09567A7A428, OS:18.5, name:iPad Air 11-inch (M3) }
+{ platform:iOS Simulator, arch:x86_64, id:05435336-CB9F-48DD-B9EB-C09567A7A428, OS:18.5, name:iPad Air 11-inch (M3) }
+{ platform:iOS Simulator, arch:arm64, id:68925E90-B176-4920-A61D-650183EB545A, OS:18.5, name:iPad Air 13-inch (M3) }
+{ platform:iOS Simulator, arch:x86_64, id:68925E90-B176-4920-A61D-650183EB545A, OS:18.5, name:iPad Air 13-inch (M3) }
+{ platform:iOS Simulator, arch:arm64, id:6F6D41C4-C343-4002-AC21-32C02064A308, OS:18.5, name:iPad Pro 11-inch (M4) }
+{ platform:iOS Simulator, arch:x86_64, id:6F6D41C4-C343-4002-AC21-32C02064A308, OS:18.5, name:iPad Pro 11-inch (M4) }
+{ platform:iOS Simulator, arch:arm64, id:BEA007CB-A5BF-4E03-A5B5-ABF6EC6D2DB9, OS:18.5, name:iPad Pro 13-inch (M4) }
+{ platform:iOS Simulator, arch:x86_64, id:BEA007CB-A5BF-4E03-A5B5-ABF6EC6D2DB9, OS:18.5, name:iPad Pro 13-inch (M4) }
+{ platform:iOS Simulator, arch:arm64, id:50EFF917-5CA6-44B0-9F2F-DE8386EECF9F, OS:18.5, name:iPad mini (A17 Pro) }
+{ platform:iOS Simulator, arch:x86_64, id:50EFF917-5CA6-44B0-9F2F-DE8386EECF9F, OS:18.5, name:iPad mini (A17 Pro) }
+{ platform:iOS Simulator, arch:arm64, id:3D7CCCF0-1264-4881-9DCE-3CBCEBD54AD1, OS:18.5, name:iPhone 16 }
+{ platform:iOS Simulator, arch:x86_64, id:3D7CCCF0-1264-4881-9DCE-3CBCEBD54AD1, OS:18.5, name:iPhone 16 }
+{ platform:iOS Simulator, arch:arm64, id:6271EFEC-820C-4462-B2A6-BE4DED0A4580, OS:18.5, name:iPhone 16 Plus }
+{ platform:iOS Simulator, arch:x86_64, id:6271EFEC-820C-4462-B2A6-BE4DED0A4580, OS:18.5, name:iPhone 16 Plus }
+{ platform:iOS Simulator, arch:arm64, id:DE262D77-4391-4936-ACCE-417599EE3E19, OS:18.5, name:iPhone 16 Pro }
+{ platform:iOS Simulator, arch:x86_64, id:DE262D77-4391-4936-ACCE-417599EE3E19, OS:18.5, name:iPhone 16 Pro }
+{ platform:iOS Simulator, arch:arm64, id:84E9782E-07E1-4BE3-B77C-E249704885C7, OS:18.5, name:iPhone 16 Pro Max }
+{ platform:iOS Simulator, arch:x86_64, id:84E9782E-07E1-4BE3-B77C-E249704885C7, OS:18.5, name:iPhone 16 Pro Max }
+{ platform:iOS Simulator, arch:arm64, id:14F7058A-882A-4D31-AC36-CE241A7252E1, OS:18.5, name:iPhone 16e }
+{ platform:iOS Simulator, arch:x86_64, id:14F7058A-882A-4D31-AC36-CE241A7252E1, OS:18.5, name:iPhone 16e }
+/Users/nicholasbardy/git/translate_app/TranslationApp/TranslationApp.xcodeproj: error: Signing for "TranslationApp" requires a development team. Select a development team in the Signing & Capabilities editor. (in target 'TranslationApp' from project 'TranslationApp')
+/Users/nicholasbardy/git/translate_app/TranslationApp/TranslationApp.xcodeproj: error: Signing for "TranslateWidget" requires a development team. Select a development team in the Signing & Capabilities editor. (in target 'TranslateWidget' from project 'TranslationApp')
+** BUILD FAILED **
+

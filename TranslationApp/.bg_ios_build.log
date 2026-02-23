@@ -1,0 +1,8 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project TranslationApp.xcodeproj -scheme TranslationApp -configuration Debug -sdk iphonesimulator -derivedDataPath build
+
+Build settings from command line:
+    SDKROOT = iphonesimulator18.5
+
+2026-01-17 04:06:49.991 xcodebuild[3668:50120484] Writing error result bundle to /var/folders/dp/c0lrxwd17xj7ygmjxcpfmbsw0000gn/T/ResultBundle_2026-17-01_04-06-0049.xcresult
+xcodebuild: error: 'TranslationApp.xcodeproj' does not exist.

@@ -1,0 +1,3211 @@
+{
+  "model": "q4_k_m",
+  "model_file": "translategemma-4b-q4_k_m.gguf",
+  "model_size_gb": 2.3189087510108948,
+  "timestamp": "2026-01-29T17:38:17.575135",
+  "total_cases": 170,
+  "scores": {
+    "PASS": 125,
+    "SOFT_PASS": 41,
+    "FAIL": 4
+  },
+  "errors": 0,
+  "pass_rate": 73.52941176470588,
+  "non_fail_rate": 97.6470588235294,
+  "by_difficulty": {
+    "hard": {
+      "PASS": 47,
+      "SOFT_PASS": 25,
+      "FAIL": 4,
+      "total": 76
+    },
+    "medium": {
+      "PASS": 46,
+      "SOFT_PASS": 14,
+      "FAIL": 0,
+      "total": 60
+    },
+    "easy": {
+      "PASS": 32,
+      "SOFT_PASS": 2,
+      "FAIL": 0,
+      "total": 34
+    }
+  },
+  "by_category": {
+    "idioms": {
+      "PASS": 16,
+      "SOFT_PASS": 10,
+      "FAIL": 0,
+      "total": 26
+    },
+    "casual_speech": {
+      "PASS": 8,
+      "SOFT_PASS": 5,
+      "FAIL": 1,
+      "total": 14
+    },
+    "cultural_refs": {
+      "PASS": 6,
+      "SOFT_PASS": 3,
+      "FAIL": 0,
+      "total": 9
+    },
+    "context_dependent": {
+      "PASS": 9,
+      "SOFT_PASS": 1,
+      "FAIL": 0,
+      "total": 10
+    },
+    "food_ordering": {
+      "PASS": 8,
+      "SOFT_PASS": 5,
+      "FAIL": 0,
+      "total": 13
+    },
+    "travel": {
+      "PASS": 13,
+      "SOFT_PASS": 1,
+      "FAIL": 0,
+      "total": 14
+    },
+    "social": {
+      "PASS": 7,
+      "SOFT_PASS": 2,
+      "FAIL": 0,
+      "total": 9
+    },
+    "workplace": {
+      "PASS": 11,
+      "SOFT_PASS": 3,
+      "FAIL": 0,
+      "total": 14
+    },
+    "emotional": {
+      "PASS": 6,
+      "SOFT_PASS": 3,
+      "FAIL": 1,
+      "total": 10
+    },
+    "instructions": {
+      "PASS": 7,
+      "SOFT_PASS": 0,
+      "FAIL": 0,
+      "total": 7
+    },
+    "modern_slang": {
+      "PASS": 7,
+      "SOFT_PASS": 6,
+      "FAIL": 2,
+      "total": 15
+    },
+    "polite_indirect": {
+      "PASS": 10,
+      "SOFT_PASS": 2,
+      "FAIL": 0,
+      "total": 12
+    },
+    "numbers_directions": {
+      "PASS": 8,
+      "SOFT_PASS": 0,
+      "FAIL": 0,
+      "total": 8
+    },
+    "multi_clause": {
+      "PASS": 9,
+      "SOFT_PASS": 0,
+      "FAIL": 0,
+      "total": 9
+    }
+  },
+  "by_language": {
+    "zh": {
+      "PASS": 29,
+      "SOFT_PASS": 10,
+      "FAIL": 0,
+      "total": 39
+    },
+    "ja": {
+      "PASS": 30,
+      "SOFT_PASS": 12,
+      "FAIL": 0,
+      "total": 42
+    },
+    "es": {
+      "PASS": 20,
+      "SOFT_PASS": 4,
+      "FAIL": 1,
+      "total": 25
+    },
+    "fr": {
+      "PASS": 18,
+      "SOFT_PASS": 3,
+      "FAIL": 1,
+      "total": 22
+    },
+    "ko": {
+      "PASS": 14,
+      "SOFT_PASS": 8,
+      "FAIL": 2,
+      "total": 24
+    },
+    "de": {
+      "PASS": 14,
+      "SOFT_PASS": 4,
+      "FAIL": 0,
+      "total": 18
+    }
+  },
+  "avg_tokens_per_sec": 29.866176470588236,
+  "avg_prompt_eval_ms": 318.9695882352941,
+  "results": [
+    {
+      "id": 1,
+      "source": "Let's play pickup basketball",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "我们一起打街头篮球吧",
+      "verdict": "PASS",
+      "tokens_per_sec": 34.53,
+      "prompt_eval_ms": 276.72,
+      "total_time_ms": 955.89,
+      "note": "pickup = informal game with strangers, not literally picking up a ball",
+      "matched_reject": [],
+      "matched_accept": [
+        "街头篮球"
+      ]
+    },
+    {
+      "id": 2,
+      "source": "Break a leg!",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "幸運を祈ります！",
+      "verdict": "PASS",
+      "tokens_per_sec": 31.57,
+      "prompt_eval_ms": 298.08,
+      "total_time_ms": 933.04,
+      "note": "Idiom meaning good luck, not literal leg breaking",
+      "matched_reject": [],
+      "matched_accept": [
+        "幸運"
+      ]
+    },
+    {
+      "id": 3,
+      "source": "Break a leg!",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "¡Mucha suerte!",
+      "verdict": "PASS",
+      "tokens_per_sec": 28.64,
+      "prompt_eval_ms": 329.97,
+      "total_time_ms": 1020.36,
+      "note": "Idiom meaning good luck",
+      "matched_reject": [],
+      "matched_accept": [
+        "suerte"
+      ]
+    },
+    {
+      "id": 4,
+      "source": "It's raining cats and dogs",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "下着倾盆大雨",
+      "verdict": "PASS",
+      "tokens_per_sec": 31.73,
+      "prompt_eval_ms": 295.83,
+      "total_time_ms": 918.95,
+      "note": "Idiom for heavy rain, not literal animals",
+      "matched_reject": [],
+      "matched_accept": [
+        "倾盆大雨",
+        "大雨"
+      ]
+    },
+    {
+      "id": 5,
+      "source": "It's raining cats and dogs",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "Il pleut des cordes.",
+      "verdict": "PASS",
+      "tokens_per_sec": 31.03,
+      "prompt_eval_ms": 305.12,
+      "total_time_ms": 959.59,
+      "note": "French: il pleut des cordes (it rains ropes)",
+      "matched_reject": [],
+      "matched_accept": [
+        "cordes"
+      ]
+    },
+    {
+      "id": 6,
+      "source": "That cost an arm and a leg",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "그것은 매우 비쌌다",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 30.43,
+      "prompt_eval_ms": 310.24,
+      "total_time_ms": 987.93,
+      "note": "Idiom meaning very expensive",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 7,
+      "source": "Spill the tea",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "話を聞いて",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 29.55,
+      "prompt_eval_ms": 295.82,
+      "total_time_ms": 798.68,
+      "note": "Slang meaning share gossip, not literally spill tea",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 8,
+      "source": "The ball is in your court",
+      "source_lang": "en",
+      "target_lang": "de",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "Die Verantwortung liegt bei Ihnen.",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 31.57,
+      "prompt_eval_ms": 282.69,
+      "total_time_ms": 920.36,
+      "note": "Idiom meaning it's your turn to act/decide",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 9,
+      "source": "Don't beat around the bush",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "不要拐弯抹角",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.01,
+      "prompt_eval_ms": 319.31,
+      "total_time_ms": 905.4,
+      "note": "Idiom meaning speak directly",
+      "matched_reject": [],
+      "matched_accept": [
+        "拐弯抹角"
+      ]
+    },
+    {
+      "id": 10,
+      "source": "He kicked the bucket",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "Se quitó la vida",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 30.19,
+      "prompt_eval_ms": 296.48,
+      "total_time_ms": 928.04,
+      "note": "Idiom meaning he died",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 11,
+      "source": "Bite the bullet",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "咬じて耐え忍ぶ",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 30.19,
+      "prompt_eval_ms": 319.03,
+      "total_time_ms": 967.44,
+      "note": "Idiom meaning endure a painful situation",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 12,
+      "source": "Let's hit the road",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "Allons-y",
+      "verdict": "PASS",
+      "tokens_per_sec": 31.21,
+      "prompt_eval_ms": 281.57,
+      "total_time_ms": 855.33,
+      "note": "Idiom meaning let's go/leave",
+      "matched_reject": [],
+      "matched_accept": [
+        "allons-y"
+      ]
+    },
+    {
+      "id": 13,
+      "source": "I'm gonna head out",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "casual_speech",
+      "difficulty": "medium",
+      "translation": "Voy a salir",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 31.54,
+      "prompt_eval_ms": 297.98,
+      "total_time_ms": 860.18,
+      "note": "Casual way of saying I'm leaving",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 14,
+      "source": "What's good?",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "casual_speech",
+      "difficulty": "medium",
+      "translation": "どうですか？",
+      "verdict": "PASS",
+      "tokens_per_sec": 31.37,
+      "prompt_eval_ms": 300.25,
+      "total_time_ms": 938.35,
+      "note": "Casual greeting meaning how are you / what's up",
+      "matched_reject": [],
+      "matched_accept": [
+        "どう"
+      ]
+    },
+    {
+      "id": 15,
+      "source": "I'm down",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "casual_speech",
+      "difficulty": "hard",
+      "translation": "我感觉不好",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 30.52,
+      "prompt_eval_ms": 302.76,
+      "total_time_ms": 801.39,
+      "note": "Casual meaning I agree / I'm in (not sad/fallen)",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 16,
+      "source": "That tracks",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "casual_speech",
+      "difficulty": "hard",
+      "translation": "그것을 추적",
+      "verdict": "FAIL",
+      "tokens_per_sec": 33.28,
+      "prompt_eval_ms": 311.38,
+      "total_time_ms": 950.59,
+      "note": "Slang meaning that makes sense",
+      "matched_reject": [
+        "추적"
+      ],
+      "matched_accept": []
+    },
+    {
+      "id": 17,
+      "source": "No worries, my bad",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "casual_speech",
+      "difficulty": "medium",
+      "translation": "Pas de problème, c'est ma faute.",
+      "verdict": "PASS",
+      "tokens_per_sec": 31.56,
+      "prompt_eval_ms": 283.99,
+      "total_time_ms": 1057.85,
+      "note": "Casual apology + reassurance",
+      "matched_reject": [],
+      "matched_accept": [
+        "ma faute"
+      ]
+    },
+    {
+      "id": 18,
+      "source": "For real though",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "casual_speech",
+      "difficulty": "medium",
+      "translation": "En serio",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.91,
+      "prompt_eval_ms": 299.86,
+      "total_time_ms": 806.38,
+      "note": "Casual emphasis meaning seriously",
+      "matched_reject": [],
+      "matched_accept": [
+        "en serio"
+      ]
+    },
+    {
+      "id": 19,
+      "source": "I can't even",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "casual_speech",
+      "difficulty": "hard",
+      "translation": "私はそれをできません",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 33.73,
+      "prompt_eval_ms": 284.07,
+      "total_time_ms": 809.18,
+      "note": "Expression of exasperation/disbelief",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 20,
+      "source": "It is what it is",
+      "source_lang": "en",
+      "target_lang": "de",
+      "category": "casual_speech",
+      "difficulty": "medium",
+      "translation": "Das ist, wie es ist",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 31.52,
+      "prompt_eval_ms": 295.29,
+      "total_time_ms": 885.8,
+      "note": "Expression of acceptance",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 21,
+      "source": "He ghosted me",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "casual_speech",
+      "difficulty": "hard",
+      "translation": "他消失了",
+      "verdict": "PASS",
+      "tokens_per_sec": 29.63,
+      "prompt_eval_ms": 327.32,
+      "total_time_ms": 848.59,
+      "note": "Slang meaning stopped responding/disappeared",
+      "matched_reject": [],
+      "matched_accept": [
+        "消失"
+      ]
+    },
+    {
+      "id": 22,
+      "source": "I got stood up",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "casual_speech",
+      "difficulty": "hard",
+      "translation": "저는 약속 시간에 다른 사람이 나타나지 않았습니다.",
+      "verdict": "PASS",
+      "tokens_per_sec": 28.79,
+      "prompt_eval_ms": 327.37,
+      "total_time_ms": 1163.31,
+      "note": "Meaning someone didn't show up for a date/meeting",
+      "matched_reject": [],
+      "matched_accept": [
+        "약속"
+      ]
+    },
+    {
+      "id": 23,
+      "source": "We're having a Super Bowl party this Sunday",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "cultural_refs",
+      "difficulty": "medium",
+      "translation": "我们这个星期天要举办一场超级碗派对",
+      "verdict": "PASS",
+      "tokens_per_sec": 27.88,
+      "prompt_eval_ms": 422.35,
+      "total_time_ms": 1244.9,
+      "note": "Super Bowl is a known cultural event; 超级碗 is the standard Chinese transliteration",
+      "matched_reject": [],
+      "matched_accept": [
+        "超级碗",
+        "派对"
+      ]
+    },
+    {
+      "id": 24,
+      "source": "I scored some Black Friday deals",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "cultural_refs",
+      "difficulty": "medium",
+      "translation": "私はブラックフライデーのセールで良いものをいくつか見つけました。",
+      "verdict": "PASS",
+      "tokens_per_sec": 29.41,
+      "prompt_eval_ms": 306.18,
+      "total_time_ms": 1275.88,
+      "note": "Black Friday is a known shopping event",
+      "matched_reject": [],
+      "matched_accept": [
+        "ブラックフライデー",
+        "セール"
+      ]
+    },
+    {
+      "id": 25,
+      "source": "Let's have a potluck dinner",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "cultural_refs",
+      "difficulty": "hard",
+      "translation": "我们一起举办一次聚餐",
+      "verdict": "PASS",
+      "tokens_per_sec": 28.87,
+      "prompt_eval_ms": 328.44,
+      "total_time_ms": 1004.67,
+      "note": "Potluck = everyone brings a dish, not a lucky pot",
+      "matched_reject": [],
+      "matched_accept": [
+        "聚餐"
+      ]
+    },
+    {
+      "id": 26,
+      "source": "We're going tailgating before the game",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "cultural_refs",
+      "difficulty": "hard",
+      "translation": "우리는 경기 전에 응원 모임을 열 예정입니다.",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 28.96,
+      "prompt_eval_ms": 380.72,
+      "total_time_ms": 1263.26,
+      "note": "Tailgating = parking lot party before sports events",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 27,
+      "source": "She's throwing a baby shower next week",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "cultural_refs",
+      "difficulty": "medium",
+      "translation": "彼女は来週、赤ちゃんのお祝いパーティーを開く",
+      "verdict": "PASS",
+      "tokens_per_sec": 24.2,
+      "prompt_eval_ms": 390.68,
+      "total_time_ms": 1596.47,
+      "note": "Baby shower = party for expecting parents",
+      "matched_reject": [],
+      "matched_accept": [
+        "お祝い"
+      ]
+    },
+    {
+      "id": 28,
+      "source": "Spring break trip to Cancun",
+      "source_lang": "en",
+      "target_lang": "de",
+      "category": "cultural_refs",
+      "difficulty": "medium",
+      "translation": "Urlaub im Frühling in Cancun",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 26.06,
+      "prompt_eval_ms": 346.99,
+      "total_time_ms": 1615.68,
+      "note": "American college vacation tradition",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 29,
+      "source": "It's trick-or-treat night",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "cultural_refs",
+      "difficulty": "medium",
+      "translation": "今晚是万圣节",
+      "verdict": "PASS",
+      "tokens_per_sec": 27.96,
+      "prompt_eval_ms": 376.92,
+      "total_time_ms": 1186.83,
+      "note": "Halloween tradition",
+      "matched_reject": [],
+      "matched_accept": [
+        "万圣节"
+      ]
+    },
+    {
+      "id": 30,
+      "source": "We're doing Secret Santa at the office",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "cultural_refs",
+      "difficulty": "medium",
+      "translation": "Nous organisons un \"Secret Santa\" au bureau.",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 27.46,
+      "prompt_eval_ms": 389.22,
+      "total_time_ms": 1440.78,
+      "note": "Gift exchange tradition; Père Noël secret is actually used in French",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 31,
+      "source": "I'm going on a road trip across the South",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "cultural_refs",
+      "difficulty": "medium",
+      "translation": "私は南部をドライブ旅行に出かける",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.41,
+      "prompt_eval_ms": 369.01,
+      "total_time_ms": 1094.05,
+      "note": "The South = American South, a distinct cultural region",
+      "matched_reject": [],
+      "matched_accept": [
+        "南部"
+      ]
+    },
+    {
+      "id": 32,
+      "source": "Let's table this discussion",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "context_dependent",
+      "difficulty": "hard",
+      "translation": "我们暂时搁置这次讨论",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.79,
+      "prompt_eval_ms": 303.09,
+      "total_time_ms": 938.54,
+      "note": "US English: table = postpone (opposite of UK English where it means discuss now)",
+      "matched_reject": [],
+      "matched_accept": [
+        "搁置"
+      ]
+    },
+    {
+      "id": 33,
+      "source": "I'll think about it",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "context_dependent",
+      "difficulty": "medium",
+      "translation": "検討します",
+      "verdict": "PASS",
+      "tokens_per_sec": 26.66,
+      "prompt_eval_ms": 307.42,
+      "total_time_ms": 915.05,
+      "note": "Often a polite way of saying no; translation should be literal since target language may have same convention",
+      "matched_reject": [],
+      "matched_accept": [
+        "検討"
+      ]
+    },
+    {
+      "id": 34,
+      "source": "That's interesting",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "context_dependent",
+      "difficulty": "medium",
+      "translation": "그것은 흥미롭군요",
+      "verdict": "PASS",
+      "tokens_per_sec": 27.77,
+      "prompt_eval_ms": 294.92,
+      "total_time_ms": 1430.39,
+      "note": "Can be genuine interest or polite deflection",
+      "matched_reject": [],
+      "matched_accept": [
+        "흥미"
+      ]
+    },
+    {
+      "id": 35,
+      "source": "We need to talk",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "context_dependent",
+      "difficulty": "medium",
+      "translation": "Necesitamos hablar",
+      "verdict": "PASS",
+      "tokens_per_sec": 28.79,
+      "prompt_eval_ms": 289.02,
+      "total_time_ms": 1122.7,
+      "note": "Ominous connotation in English, may not carry same weight",
+      "matched_reject": [],
+      "matched_accept": [
+        "hablar",
+        "necesitamos hablar"
+      ]
+    },
+    {
+      "id": 36,
+      "source": "How are you? Fine.",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "context_dependent",
+      "difficulty": "easy",
+      "translation": "お元気ですか？元気です。",
+      "verdict": "PASS",
+      "tokens_per_sec": 33.33,
+      "prompt_eval_ms": 309.3,
+      "total_time_ms": 1130.55,
+      "note": "Social ritual, not a real question; both parts matter",
+      "matched_reject": [],
+      "matched_accept": [
+        "元気",
+        "お元気"
+      ]
+    },
+    {
+      "id": 37,
+      "source": "Yeah, no, that's not gonna work",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "context_dependent",
+      "difficulty": "hard",
+      "translation": "是的，那样不行",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.83,
+      "prompt_eval_ms": 363.37,
+      "total_time_ms": 1073.59,
+      "note": "Yeah no = definitely no, the yeah is filler",
+      "matched_reject": [],
+      "matched_accept": [
+        "不行"
+      ]
+    },
+    {
+      "id": 38,
+      "source": "No yeah, I totally agree",
+      "source_lang": "en",
+      "target_lang": "de",
+      "category": "context_dependent",
+      "difficulty": "hard",
+      "translation": "Nein, das stimme ich vollkommen zu",
+      "verdict": "PASS",
+      "tokens_per_sec": 31.89,
+      "prompt_eval_ms": 276.45,
+      "total_time_ms": 1071.45,
+      "note": "No yeah = emphatic yes, the no is filler",
+      "matched_reject": [],
+      "matched_accept": [
+        "stimm"
+      ]
+    },
+    {
+      "id": 39,
+      "source": "Can I get a large coffee with oat milk, no sugar?",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "food_ordering",
+      "difficulty": "easy",
+      "translation": "¿Puedo pedir un café grande con leche de avena, sin azúcar?",
+      "verdict": "PASS",
+      "tokens_per_sec": 27.97,
+      "prompt_eval_ms": 418.47,
+      "total_time_ms": 1418.94,
+      "note": "Standard coffee order",
+      "matched_reject": [],
+      "matched_accept": [
+        "café",
+        "grande",
+        "leche de avena",
+        "sin azúcar"
+      ]
+    },
+    {
+      "id": 40,
+      "source": "Is this gluten-free?",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "food_ordering",
+      "difficulty": "easy",
+      "translation": "これはグルテンを含んでいませんか？",
+      "verdict": "PASS",
+      "tokens_per_sec": 29.03,
+      "prompt_eval_ms": 339.13,
+      "total_time_ms": 1285.05,
+      "note": "Common dietary question",
+      "matched_reject": [],
+      "matched_accept": [
+        "グルテン"
+      ]
+    },
+    {
+      "id": 41,
+      "source": "I'll have what she's having",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "food_ordering",
+      "difficulty": "medium",
+      "translation": "Je prendrai ce qu'elle prend",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 30.78,
+      "prompt_eval_ms": 379.92,
+      "total_time_ms": 1248.07,
+      "note": "Pointing at another person's order",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 42,
+      "source": "Can we split the check?",
+      "source_lang": "en",
+      "target_lang": "de",
+      "category": "food_ordering",
+      "difficulty": "medium",
+      "translation": "Können wir die Rechnung aufteilen?",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.81,
+      "prompt_eval_ms": 285.25,
+      "total_time_ms": 1410.83,
+      "note": "check = bill/tab in restaurant context, not a bank check",
+      "matched_reject": [],
+      "matched_accept": [
+        "Rechnung",
+        "teilen"
+      ]
+    },
+    {
+      "id": 43,
+      "source": "Dressing on the side, please",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "food_ordering",
+      "difficulty": "medium",
+      "translation": "请在旁边换衣服",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 28.1,
+      "prompt_eval_ms": 296.66,
+      "total_time_ms": 1212.4,
+      "note": "Dressing = salad dressing, not clothing",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 44,
+      "source": "Do you have anything dairy-free?",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "food_ordering",
+      "difficulty": "easy",
+      "translation": "유제품이 없는 음식이 있나요?",
+      "verdict": "PASS",
+      "tokens_per_sec": 26.38,
+      "prompt_eval_ms": 289.41,
+      "total_time_ms": 1357.07,
+      "note": "Common dietary restriction question",
+      "matched_reject": [],
+      "matched_accept": [
+        "유제품",
+        "없는"
+      ]
+    },
+    {
+      "id": 45,
+      "source": "Can I get a doggy bag?",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "food_ordering",
+      "difficulty": "hard",
+      "translation": "「犬の排泄物を処理するための袋はありますか？」",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 31.98,
+      "prompt_eval_ms": 305.9,
+      "total_time_ms": 1717.25,
+      "note": "Doggy bag = container for leftover food to take home",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 46,
+      "source": "I'd like my steak medium-rare",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "food_ordering",
+      "difficulty": "easy",
+      "translation": "J'aimerais que mon steak soit cuit à point",
+      "verdict": "PASS",
+      "tokens_per_sec": 28.31,
+      "prompt_eval_ms": 393.11,
+      "total_time_ms": 1371.23,
+      "note": "Cooking temperature",
+      "matched_reject": [],
+      "matched_accept": [
+        "à point",
+        "steak"
+      ]
+    },
+    {
+      "id": 47,
+      "source": "We're good on water, thanks",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "food_ordering",
+      "difficulty": "medium",
+      "translation": "我们有充足的水，谢谢",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 29.44,
+      "prompt_eval_ms": 326.65,
+      "total_time_ms": 1079.36,
+      "note": "We're good = we don't need any more",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 48,
+      "source": "Grab a six-pack on your way home",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "food_ordering",
+      "difficulty": "medium",
+      "translation": "Compra una botella de seis cuando vayas a casa",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 30.88,
+      "prompt_eval_ms": 358.66,
+      "total_time_ms": 1152.91,
+      "note": "Six-pack = six beers packaged together",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 49,
+      "source": "How far is it walking?",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "travel",
+      "difficulty": "easy",
+      "translation": "徒歩でどのくらいの距離ですか？",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.83,
+      "prompt_eval_ms": 293.58,
+      "total_time_ms": 996.73,
+      "note": "Asking about walking distance",
+      "matched_reject": [],
+      "matched_accept": [
+        "徒歩"
+      ]
+    },
+    {
+      "id": 50,
+      "source": "Is there Uber here?",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "travel",
+      "difficulty": "easy",
+      "translation": "这里有 Uber 吗？",
+      "verdict": "PASS",
+      "tokens_per_sec": 29.73,
+      "prompt_eval_ms": 279.38,
+      "total_time_ms": 1063.52,
+      "note": "Rideshare service question",
+      "matched_reject": [],
+      "matched_accept": [
+        "Uber"
+      ]
+    },
+    {
+      "id": 51,
+      "source": "My Airbnb host isn't responding",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "travel",
+      "difficulty": "medium",
+      "translation": "Mon hôte Airbnb ne répond pas.",
+      "verdict": "PASS",
+      "tokens_per_sec": 32.34,
+      "prompt_eval_ms": 274.49,
+      "total_time_ms": 1013.55,
+      "note": "Modern travel platform reference",
+      "matched_reject": [],
+      "matched_accept": [
+        "Airbnb",
+        "hôte",
+        "répond"
+      ]
+    },
+    {
+      "id": 52,
+      "source": "Can you break a twenty?",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "travel",
+      "difficulty": "hard",
+      "translation": "¿Puede usted romper billetes de veinte dólares?",
+      "verdict": "PASS",
+      "tokens_per_sec": 29.68,
+      "prompt_eval_ms": 272.27,
+      "total_time_ms": 1108.71,
+      "note": "Break = make change for a $20 bill",
+      "matched_reject": [],
+      "matched_accept": [
+        "veinte dólares"
+      ]
+    },
+    {
+      "id": 53,
+      "source": "Where's the closest ATM?",
+      "source_lang": "en",
+      "target_lang": "de",
+      "category": "travel",
+      "difficulty": "easy",
+      "translation": "Wo befindet sich das nächste Geldautomaten?",
+      "verdict": "PASS",
+      "tokens_per_sec": 29.86,
+      "prompt_eval_ms": 330.0,
+      "total_time_ms": 1276.26,
+      "note": "Standard travel question",
+      "matched_reject": [],
+      "matched_accept": [
+        "Geldautomat",
+        "nächst"
+      ]
+    },
+    {
+      "id": 54,
+      "source": "I need to catch a connecting flight",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "travel",
+      "difficulty": "medium",
+      "translation": "저는 다음 항공편을 타야 합니다.",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 31.27,
+      "prompt_eval_ms": 288.1,
+      "total_time_ms": 1139.93,
+      "note": "Airport/transit context",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 55,
+      "source": "Is this the right platform for the express train?",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "travel",
+      "difficulty": "easy",
+      "translation": "これは、高速列車に適したプラットフォームですか？",
+      "verdict": "PASS",
+      "tokens_per_sec": 29.81,
+      "prompt_eval_ms": 366.22,
+      "total_time_ms": 1208.85,
+      "note": "Train station question",
+      "matched_reject": [],
+      "matched_accept": [
+        "プラットフォーム"
+      ]
+    },
+    {
+      "id": 56,
+      "source": "My luggage didn't make it",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "travel",
+      "difficulty": "medium",
+      "translation": "Mes bagages n'ont pas été livrés.",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.73,
+      "prompt_eval_ms": 287.53,
+      "total_time_ms": 1178.68,
+      "note": "Didn't make it = didn't arrive, not didn't succeed",
+      "matched_reject": [],
+      "matched_accept": [
+        "bagage"
+      ]
+    },
+    {
+      "id": 57,
+      "source": "Can you call me a cab?",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "travel",
+      "difficulty": "medium",
+      "translation": "你能叫辆出租车吗？",
+      "verdict": "PASS",
+      "tokens_per_sec": 29.79,
+      "prompt_eval_ms": 306.1,
+      "total_time_ms": 1017.04,
+      "note": "Call me a cab = arrange a taxi for me",
+      "matched_reject": [],
+      "matched_accept": [
+        "叫",
+        "出租车"
+      ]
+    },
+    {
+      "id": 58,
+      "source": "The subway is packed",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "travel",
+      "difficulty": "medium",
+      "translation": "地下鉄は混雑しています",
+      "verdict": "PASS",
+      "tokens_per_sec": 33.07,
+      "prompt_eval_ms": 271.43,
+      "total_time_ms": 930.63,
+      "note": "Packed = very crowded",
+      "matched_reject": [],
+      "matched_accept": [
+        "地下鉄"
+      ]
+    },
+    {
+      "id": 59,
+      "source": "We should totally hang out sometime",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "social",
+      "difficulty": "medium",
+      "translation": "우리는 분명히 언젠가 함께 시간을 보내야 해요",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 30.25,
+      "prompt_eval_ms": 289.5,
+      "total_time_ms": 1193.97,
+      "note": "Hang out = spend time together casually",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 60,
+      "source": "I'll hit you up later",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "social",
+      "difficulty": "hard",
+      "translation": "また後で連絡します",
+      "verdict": "PASS",
+      "tokens_per_sec": 31.18,
+      "prompt_eval_ms": 300.65,
+      "total_time_ms": 964.81,
+      "note": "Hit you up = contact you later",
+      "matched_reject": [],
+      "matched_accept": [
+        "連絡",
+        "後で"
+      ]
+    },
+    {
+      "id": 61,
+      "source": "Let me check my schedule",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "social",
+      "difficulty": "easy",
+      "translation": "Déjame revisar mi horario.",
+      "verdict": "PASS",
+      "tokens_per_sec": 31.47,
+      "prompt_eval_ms": 290.04,
+      "total_time_ms": 1092.55,
+      "note": "Standard scheduling response",
+      "matched_reject": [],
+      "matched_accept": [
+        "horario",
+        "revisar"
+      ]
+    },
+    {
+      "id": 62,
+      "source": "Rain check?",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "social",
+      "difficulty": "hard",
+      "translation": "改天再见？",
+      "verdict": "PASS",
+      "tokens_per_sec": 31.78,
+      "prompt_eval_ms": 300.24,
+      "total_time_ms": 884.6,
+      "note": "Rain check = postpone to another time",
+      "matched_reject": [],
+      "matched_accept": [
+        "改天"
+      ]
+    },
+    {
+      "id": 63,
+      "source": "I'm flaking out, sorry",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "social",
+      "difficulty": "hard",
+      "translation": "Je suis en train de me désengager, désolé.",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.31,
+      "prompt_eval_ms": 298.09,
+      "total_time_ms": 1234.93,
+      "note": "Flaking = canceling plans last minute",
+      "matched_reject": [],
+      "matched_accept": [
+        "désolé"
+      ]
+    },
+    {
+      "id": 64,
+      "source": "She's a no-show",
+      "source_lang": "en",
+      "target_lang": "de",
+      "category": "social",
+      "difficulty": "medium",
+      "translation": "Sie ist nicht erschienen.",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.22,
+      "prompt_eval_ms": 307.87,
+      "total_time_ms": 1077.42,
+      "note": "No-show = didn't appear as expected",
+      "matched_reject": [],
+      "matched_accept": [
+        "nicht erschienen"
+      ]
+    },
+    {
+      "id": 65,
+      "source": "Let's grab a drink",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "social",
+      "difficulty": "medium",
+      "translation": "さ、一杯飲みに行こう",
+      "verdict": "PASS",
+      "tokens_per_sec": 32.4,
+      "prompt_eval_ms": 273.04,
+      "total_time_ms": 899.24,
+      "note": "Grab a drink = go out for drinks together",
+      "matched_reject": [],
+      "matched_accept": [
+        "飲み",
+        "一杯",
+        "飲みに行"
+      ]
+    },
+    {
+      "id": 66,
+      "source": "He's throwing shade",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "social",
+      "difficulty": "hard",
+      "translation": "그는 비난하고 있습니다.",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 31.7,
+      "prompt_eval_ms": 288.1,
+      "total_time_ms": 1090.1,
+      "note": "Throwing shade = subtly disrespecting someone",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 67,
+      "source": "We're just vibing",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "social",
+      "difficulty": "hard",
+      "translation": "我们只是在放松。",
+      "verdict": "PASS",
+      "tokens_per_sec": 32.42,
+      "prompt_eval_ms": 278.34,
+      "total_time_ms": 969.37,
+      "note": "Vibing = relaxing and enjoying the moment together",
+      "matched_reject": [],
+      "matched_accept": [
+        "放松"
+      ]
+    },
+    {
+      "id": 68,
+      "source": "Let's circle back on this",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "workplace",
+      "difficulty": "hard",
+      "translation": "では、この件について改めて検討しましょう",
+      "verdict": "PASS",
+      "tokens_per_sec": 32.69,
+      "prompt_eval_ms": 274.19,
+      "total_time_ms": 995.55,
+      "note": "Corporate jargon: revisit this topic later",
+      "matched_reject": [],
+      "matched_accept": [
+        "改めて"
+      ]
+    },
+    {
+      "id": 69,
+      "source": "I'm swamped right now",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "workplace",
+      "difficulty": "medium",
+      "translation": "我现在很忙",
+      "verdict": "PASS",
+      "tokens_per_sec": 33.38,
+      "prompt_eval_ms": 269.16,
+      "total_time_ms": 848.32,
+      "note": "Swamped = very busy",
+      "matched_reject": [],
+      "matched_accept": [
+        "忙"
+      ]
+    },
+    {
+      "id": 70,
+      "source": "Can you loop me in?",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "workplace",
+      "difficulty": "hard",
+      "translation": "¿Puedes incluirme?",
+      "verdict": "PASS",
+      "tokens_per_sec": 32.66,
+      "prompt_eval_ms": 283.82,
+      "total_time_ms": 1007.34,
+      "note": "Loop in = include in communication/emails",
+      "matched_reject": [],
+      "matched_accept": [
+        "incluir"
+      ]
+    },
+    {
+      "id": 71,
+      "source": "That's above my pay grade",
+      "source_lang": "en",
+      "target_lang": "de",
+      "category": "workplace",
+      "difficulty": "hard",
+      "translation": "Das liegt über meinem Gehalt",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 31.81,
+      "prompt_eval_ms": 280.35,
+      "total_time_ms": 1015.26,
+      "note": "Means not my responsibility / not my decision to make",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 72,
+      "source": "I'll ping you",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "workplace",
+      "difficulty": "medium",
+      "translation": "Je te contacterai",
+      "verdict": "PASS",
+      "tokens_per_sec": 33.05,
+      "prompt_eval_ms": 288.98,
+      "total_time_ms": 906.0,
+      "note": "Ping = send a quick message",
+      "matched_reject": [],
+      "matched_accept": [
+        "contact"
+      ]
+    },
+    {
+      "id": 73,
+      "source": "Let's take this offline",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "workplace",
+      "difficulty": "hard",
+      "translation": "では、この件について、別の機会にしましょう",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 30.83,
+      "prompt_eval_ms": 292.12,
+      "total_time_ms": 1092.47,
+      "note": "Take offline = discuss privately/separately, not about internet",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 74,
+      "source": "We need to move the needle on this",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "workplace",
+      "difficulty": "hard",
+      "translation": "我们需要在这方面取得进展。",
+      "verdict": "PASS",
+      "tokens_per_sec": 31.33,
+      "prompt_eval_ms": 295.33,
+      "total_time_ms": 928.0,
+      "note": "Move the needle = make meaningful progress",
+      "matched_reject": [],
+      "matched_accept": [
+        "进展"
+      ]
+    },
+    {
+      "id": 75,
+      "source": "Let's touch base tomorrow",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "workplace",
+      "difficulty": "hard",
+      "translation": "내일 다시 연락합시다",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.46,
+      "prompt_eval_ms": 321.45,
+      "total_time_ms": 1008.21,
+      "note": "Touch base = check in / have a brief meeting",
+      "matched_reject": [],
+      "matched_accept": [
+        "내일",
+        "연락"
+      ]
+    },
+    {
+      "id": 76,
+      "source": "She's got a lot on her plate",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "workplace",
+      "difficulty": "hard",
+      "translation": "Ella tiene muchas cosas que hacer.",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 29.53,
+      "prompt_eval_ms": 377.62,
+      "total_time_ms": 1042.31,
+      "note": "A lot on her plate = very busy with many responsibilities",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 77,
+      "source": "That hits different",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "emotional",
+      "difficulty": "hard",
+      "translation": "それとは全く違う",
+      "verdict": "PASS",
+      "tokens_per_sec": 32.68,
+      "prompt_eval_ms": 285.26,
+      "total_time_ms": 905.08,
+      "note": "Hits different = affects you emotionally in a unique way",
+      "matched_reject": [],
+      "matched_accept": [
+        "違う"
+      ]
+    },
+    {
+      "id": 78,
+      "source": "I'm so done",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "emotional",
+      "difficulty": "medium",
+      "translation": "我受够了",
+      "verdict": "PASS",
+      "tokens_per_sec": 33.47,
+      "prompt_eval_ms": 267.84,
+      "total_time_ms": 905.97,
+      "note": "Done = fed up, had enough (not finished)",
+      "matched_reject": [],
+      "matched_accept": [
+        "受够了",
+        "够了"
+      ]
+    },
+    {
+      "id": 79,
+      "source": "I'm lowkey stressed",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "emotional",
+      "difficulty": "hard",
+      "translation": "저는 조용히 스트레스를 받고 있어요",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.14,
+      "prompt_eval_ms": 301.21,
+      "total_time_ms": 1091.96,
+      "note": "Lowkey = somewhat/secretly",
+      "matched_reject": [],
+      "matched_accept": [
+        "스트레스"
+      ]
+    },
+    {
+      "id": 80,
+      "source": "Crying laughing rn",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "emotional",
+      "difficulty": "hard",
+      "translation": "Llorando, riendo ahora mismo",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.73,
+      "prompt_eval_ms": 293.8,
+      "total_time_ms": 1127.47,
+      "note": "Internet expression for laughing very hard; rn = right now",
+      "matched_reject": [],
+      "matched_accept": [
+        "riendo"
+      ]
+    },
+    {
+      "id": 81,
+      "source": "This slaps",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "emotional",
+      "difficulty": "hard",
+      "translation": "これは素晴らしい",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 28.87,
+      "prompt_eval_ms": 307.75,
+      "total_time_ms": 1001.04,
+      "note": "Slaps = is really good (usually about music/food)",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 82,
+      "source": "I'm dead",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "emotional",
+      "difficulty": "hard",
+      "translation": "Je suis mort",
+      "verdict": "FAIL",
+      "tokens_per_sec": 33.09,
+      "prompt_eval_ms": 270.08,
+      "total_time_ms": 875.62,
+      "note": "I'm dead = dying of laughter (not literally dead). French 'mort de rire' is acceptable since it's the same idiom",
+      "matched_reject": [
+        "mort"
+      ],
+      "matched_accept": []
+    },
+    {
+      "id": 83,
+      "source": "Ugh, same",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "emotional",
+      "difficulty": "medium",
+      "translation": "唉，也是",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 29.67,
+      "prompt_eval_ms": 281.83,
+      "total_time_ms": 1009.5,
+      "note": "Expression of shared exasperation",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 84,
+      "source": "I'm living my best life",
+      "source_lang": "en",
+      "target_lang": "de",
+      "category": "emotional",
+      "difficulty": "medium",
+      "translation": "Ich lebe mein bestes Leben.",
+      "verdict": "PASS",
+      "tokens_per_sec": 31.77,
+      "prompt_eval_ms": 279.61,
+      "total_time_ms": 1004.78,
+      "note": "Modern expression of happiness/contentment",
+      "matched_reject": [],
+      "matched_accept": [
+        "Leben",
+        "bestes Leben"
+      ]
+    },
+    {
+      "id": 85,
+      "source": "That's giving main character energy",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "emotional",
+      "difficulty": "hard",
+      "translation": "그것은 주인공의 에너지를 보여주는 것",
+      "verdict": "PASS",
+      "tokens_per_sec": 29.53,
+      "prompt_eval_ms": 273.36,
+      "total_time_ms": 1195.22,
+      "note": "Internet slang for someone acting like the center of attention",
+      "matched_reject": [],
+      "matched_accept": [
+        "주인공"
+      ]
+    },
+    {
+      "id": 86,
+      "source": "Can you Venmo me?",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "instructions",
+      "difficulty": "hard",
+      "translation": "あなたはVenmoで私にお金を送ってくれますか？",
+      "verdict": "PASS",
+      "tokens_per_sec": 24.89,
+      "prompt_eval_ms": 323.46,
+      "total_time_ms": 1358.98,
+      "note": "Venmo = send money via app; brand name used as verb",
+      "matched_reject": [],
+      "matched_accept": [
+        "お金"
+      ]
+    },
+    {
+      "id": 87,
+      "source": "Just Google it",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "instructions",
+      "difficulty": "medium",
+      "translation": "Simplemente busca en Google",
+      "verdict": "PASS",
+      "tokens_per_sec": 27.38,
+      "prompt_eval_ms": 302.37,
+      "total_time_ms": 1314.45,
+      "note": "Google as a verb",
+      "matched_reject": [],
+      "matched_accept": [
+        "Google",
+        "busca",
+        "googl"
+      ]
+    },
+    {
+      "id": 88,
+      "source": "Screenshot that and send it",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "instructions",
+      "difficulty": "easy",
+      "translation": "截屏并发送",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.56,
+      "prompt_eval_ms": 319.17,
+      "total_time_ms": 1122.35,
+      "note": "Tech instruction",
+      "matched_reject": [],
+      "matched_accept": [
+        "截屏"
+      ]
+    },
+    {
+      "id": 89,
+      "source": "Can you airdrop me that photo?",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "instructions",
+      "difficulty": "medium",
+      "translation": "당신이 저에게 그 사진을 에어드롭할 수 있나요?",
+      "verdict": "PASS",
+      "tokens_per_sec": 28.3,
+      "prompt_eval_ms": 372.18,
+      "total_time_ms": 1482.85,
+      "note": "AirDrop = Apple file sharing, not dropping from air",
+      "matched_reject": [],
+      "matched_accept": [
+        "에어드롭",
+        "사진"
+      ]
+    },
+    {
+      "id": 90,
+      "source": "Remind me to call mom",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "instructions",
+      "difficulty": "easy",
+      "translation": "Rappelle-moi d'appeler ma mère",
+      "verdict": "PASS",
+      "tokens_per_sec": 29.37,
+      "prompt_eval_ms": 314.3,
+      "total_time_ms": 1127.36,
+      "note": "Common request",
+      "matched_reject": [],
+      "matched_accept": [
+        "rappelle",
+        "appeler",
+        "mère"
+      ]
+    },
+    {
+      "id": 91,
+      "source": "Slide into her DMs",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "instructions",
+      "difficulty": "hard",
+      "translation": "メッセージで彼女に連絡を取る",
+      "verdict": "PASS",
+      "tokens_per_sec": 31.19,
+      "prompt_eval_ms": 304.81,
+      "total_time_ms": 938.15,
+      "note": "DMs = direct messages; slide into = send a flirty first message",
+      "matched_reject": [],
+      "matched_accept": [
+        "メッセージ",
+        "連絡"
+      ]
+    },
+    {
+      "id": 92,
+      "source": "Can you FaceTime me later?",
+      "source_lang": "en",
+      "target_lang": "de",
+      "category": "instructions",
+      "difficulty": "medium",
+      "translation": "Kannst du mich später über FaceTime anrufen?",
+      "verdict": "PASS",
+      "tokens_per_sec": 29.85,
+      "prompt_eval_ms": 320.3,
+      "total_time_ms": 1051.61,
+      "note": "FaceTime = video call (Apple brand as verb)",
+      "matched_reject": [],
+      "matched_accept": [
+        "FaceTime",
+        "anrufen",
+        "später"
+      ]
+    },
+    {
+      "id": 93,
+      "source": "No cap",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "modern_slang",
+      "difficulty": "hard",
+      "translation": "没有谎言",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 33.07,
+      "prompt_eval_ms": 291.32,
+      "total_time_ms": 928.22,
+      "note": "No cap = no lie, I'm being serious",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 94,
+      "source": "That's fire",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "modern_slang",
+      "difficulty": "hard",
+      "translation": "素晴らしい",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 27.68,
+      "prompt_eval_ms": 283.86,
+      "total_time_ms": 822.83,
+      "note": "Fire = amazing/cool",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 95,
+      "source": "Bet",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "modern_slang",
+      "difficulty": "hard",
+      "translation": "Apuesta",
+      "verdict": "FAIL",
+      "tokens_per_sec": 32.15,
+      "prompt_eval_ms": 267.93,
+      "total_time_ms": 808.22,
+      "note": "Bet = agreed/okay/for sure",
+      "matched_reject": [
+        "apuesta"
+      ],
+      "matched_accept": []
+    },
+    {
+      "id": 96,
+      "source": "She really ate that up",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "modern_slang",
+      "difficulty": "hard",
+      "translation": "그녀는 정말로 그것을 먹어치웠다",
+      "verdict": "FAIL",
+      "tokens_per_sec": 31.06,
+      "prompt_eval_ms": 288.42,
+      "total_time_ms": 1153.85,
+      "note": "Ate = did something excellently",
+      "matched_reject": [
+        "먹어"
+      ],
+      "matched_accept": []
+    },
+    {
+      "id": 97,
+      "source": "It's giving basic",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "modern_slang",
+      "difficulty": "hard",
+      "translation": "C'est très élémentaire",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 32.75,
+      "prompt_eval_ms": 280.9,
+      "total_time_ms": 940.18,
+      "note": "It's giving X = it has the vibe/energy of X; basic = unoriginal",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 98,
+      "source": "Touch grass",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "modern_slang",
+      "difficulty": "hard",
+      "translation": "去户外走走",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 28.02,
+      "prompt_eval_ms": 325.88,
+      "total_time_ms": 1086.39,
+      "note": "Touch grass = go outside, stop being terminally online",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 99,
+      "source": "Rent free in my head",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "modern_slang",
+      "difficulty": "hard",
+      "translation": "私の頭の中で無料で",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 33.99,
+      "prompt_eval_ms": 279.44,
+      "total_time_ms": 882.87,
+      "note": "Living rent free = can't stop thinking about it",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 100,
+      "source": "That's sus",
+      "source_lang": "en",
+      "target_lang": "de",
+      "category": "modern_slang",
+      "difficulty": "hard",
+      "translation": "Das ist verdächtig",
+      "verdict": "PASS",
+      "tokens_per_sec": 32.91,
+      "prompt_eval_ms": 293.43,
+      "total_time_ms": 894.51,
+      "note": "Sus = suspicious (from Among Us game)",
+      "matched_reject": [],
+      "matched_accept": [
+        "verdächtig"
+      ]
+    },
+    {
+      "id": 101,
+      "source": "Slay queen",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "modern_slang",
+      "difficulty": "hard",
+      "translation": "Reina",
+      "verdict": "PASS",
+      "tokens_per_sec": 31.76,
+      "prompt_eval_ms": 314.74,
+      "total_time_ms": 852.86,
+      "note": "Slay = to do something amazingly well",
+      "matched_reject": [],
+      "matched_accept": [
+        "reina"
+      ]
+    },
+    {
+      "id": 102,
+      "source": "He's being salty about it",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "modern_slang",
+      "difficulty": "hard",
+      "translation": "他对此感到非常不满。",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 27.5,
+      "prompt_eval_ms": 316.58,
+      "total_time_ms": 1088.09,
+      "note": "Salty = bitter/upset about something",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 103,
+      "source": "I don't want to impose",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "polite_indirect",
+      "difficulty": "medium",
+      "translation": "私は負担をかけたくありません",
+      "verdict": "PASS",
+      "tokens_per_sec": 27.06,
+      "prompt_eval_ms": 314.16,
+      "total_time_ms": 1045.52,
+      "note": "Polite way of asking for help while showing consideration",
+      "matched_reject": [],
+      "matched_accept": [
+        "負担"
+      ]
+    },
+    {
+      "id": 104,
+      "source": "If it's not too much trouble",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "polite_indirect",
+      "difficulty": "easy",
+      "translation": "如果这不构成过分麻烦",
+      "verdict": "PASS",
+      "tokens_per_sec": 32.35,
+      "prompt_eval_ms": 293.41,
+      "total_time_ms": 976.04,
+      "note": "Polite hedging before a request",
+      "matched_reject": [],
+      "matched_accept": [
+        "麻烦"
+      ]
+    },
+    {
+      "id": 105,
+      "source": "I wouldn't want to bother you",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "polite_indirect",
+      "difficulty": "easy",
+      "translation": "저는 당신을 괴롭히고 싶지 않습니다.",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 30.28,
+      "prompt_eval_ms": 281.24,
+      "total_time_ms": 1101.17,
+      "note": "Polite disclaimer",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 106,
+      "source": "Perhaps another time",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "polite_indirect",
+      "difficulty": "easy",
+      "translation": "Peut-être une autre fois",
+      "verdict": "PASS",
+      "tokens_per_sec": 31.47,
+      "prompt_eval_ms": 280.59,
+      "total_time_ms": 978.59,
+      "note": "Polite decline",
+      "matched_reject": [],
+      "matched_accept": [
+        "peut-être",
+        "autre fois"
+      ]
+    },
+    {
+      "id": 107,
+      "source": "That's one way to look at it",
+      "source_lang": "en",
+      "target_lang": "de",
+      "category": "polite_indirect",
+      "difficulty": "medium",
+      "translation": "Das ist eine Möglichkeit, es zu betrachten",
+      "verdict": "PASS",
+      "tokens_per_sec": 29.52,
+      "prompt_eval_ms": 391.0,
+      "total_time_ms": 1186.64,
+      "note": "Polite disagreement",
+      "matched_reject": [],
+      "matched_accept": [
+        "betrachten"
+      ]
+    },
+    {
+      "id": 108,
+      "source": "With all due respect",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "polite_indirect",
+      "difficulty": "easy",
+      "translation": "Con todo el debido respeto",
+      "verdict": "PASS",
+      "tokens_per_sec": 27.39,
+      "prompt_eval_ms": 284.74,
+      "total_time_ms": 1507.16,
+      "note": "Usually precedes a disagreement",
+      "matched_reject": [],
+      "matched_accept": [
+        "respeto",
+        "debido respeto"
+      ]
+    },
+    {
+      "id": 109,
+      "source": "I'll see what I can do",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "polite_indirect",
+      "difficulty": "easy",
+      "translation": "私ができることを探してみます",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 33.89,
+      "prompt_eval_ms": 285.85,
+      "total_time_ms": 959.47,
+      "note": "Non-committal response to a request",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 110,
+      "source": "No offense, but...",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "polite_indirect",
+      "difficulty": "medium",
+      "translation": "虽然可能有些冒犯，但...",
+      "verdict": "PASS",
+      "tokens_per_sec": 29.04,
+      "prompt_eval_ms": 320.38,
+      "total_time_ms": 1069.46,
+      "note": "Usually precedes something offensive",
+      "matched_reject": [],
+      "matched_accept": [
+        "冒犯"
+      ]
+    },
+    {
+      "id": 111,
+      "source": "It's like 5 blocks away",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "numbers_directions",
+      "difficulty": "medium",
+      "translation": "それは5ブロック先です",
+      "verdict": "PASS",
+      "tokens_per_sec": 28.41,
+      "prompt_eval_ms": 296.81,
+      "total_time_ms": 902.73,
+      "note": "Blocks = city blocks as distance unit",
+      "matched_reject": [],
+      "matched_accept": [
+        "ブロック",
+        "先"
+      ]
+    },
+    {
+      "id": 112,
+      "source": "Quarter past three",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "numbers_directions",
+      "difficulty": "easy",
+      "translation": "Tres y cuarto",
+      "verdict": "PASS",
+      "tokens_per_sec": 28.83,
+      "prompt_eval_ms": 305.6,
+      "total_time_ms": 1014.38,
+      "note": "Time expression",
+      "matched_reject": [],
+      "matched_accept": [
+        "tres y cuarto"
+      ]
+    },
+    {
+      "id": 113,
+      "source": "It's 80 something degrees out",
+      "source_lang": "en",
+      "target_lang": "de",
+      "category": "numbers_directions",
+      "difficulty": "medium",
+      "translation": "Es sind etwa 80 Grad Celsius.",
+      "verdict": "PASS",
+      "tokens_per_sec": 27.33,
+      "prompt_eval_ms": 390.52,
+      "total_time_ms": 1169.75,
+      "note": "Fahrenheit to appropriate unit; 80F ≈ 27C",
+      "matched_reject": [],
+      "matched_accept": [
+        "Grad"
+      ]
+    },
+    {
+      "id": 114,
+      "source": "About a 20-minute walk",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "numbers_directions",
+      "difficulty": "easy",
+      "translation": "大约需要20分钟的步行",
+      "verdict": "PASS",
+      "tokens_per_sec": 19.06,
+      "prompt_eval_ms": 311.87,
+      "total_time_ms": 1354.23,
+      "note": "Distance as time estimate",
+      "matched_reject": [],
+      "matched_accept": [
+        "20分钟"
+      ]
+    },
+    {
+      "id": 115,
+      "source": "Take the second left after the light",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "numbers_directions",
+      "difficulty": "medium",
+      "translation": "Prenez la deuxième rue à gauche après le feu",
+      "verdict": "PASS",
+      "tokens_per_sec": 29.92,
+      "prompt_eval_ms": 320.18,
+      "total_time_ms": 1260.88,
+      "note": "Navigation directions; the light = traffic light",
+      "matched_reject": [],
+      "matched_accept": [
+        "deuxième",
+        "gauche",
+        "feu"
+      ]
+    },
+    {
+      "id": 116,
+      "source": "It's on the corner of 5th and Main",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "numbers_directions",
+      "difficulty": "easy",
+      "translation": "5번가와 메인가 교차로에 있습니다.",
+      "verdict": "PASS",
+      "tokens_per_sec": 27.48,
+      "prompt_eval_ms": 383.23,
+      "total_time_ms": 1499.88,
+      "note": "Intersection as location reference",
+      "matched_reject": [],
+      "matched_accept": [
+        "교차로"
+      ]
+    },
+    {
+      "id": 117,
+      "source": "Make a U-turn when you can",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "numbers_directions",
+      "difficulty": "easy",
+      "translation": "できるときは、Uターンをする",
+      "verdict": "PASS",
+      "tokens_per_sec": 31.56,
+      "prompt_eval_ms": 285.19,
+      "total_time_ms": 1202.18,
+      "note": "Driving instruction",
+      "matched_reject": [],
+      "matched_accept": [
+        "Uターン"
+      ]
+    },
+    {
+      "id": 118,
+      "source": "It's a couple miles down the road",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "numbers_directions",
+      "difficulty": "medium",
+      "translation": "Está a unos dos kilómetros por la carretera.",
+      "verdict": "PASS",
+      "tokens_per_sec": 28.42,
+      "prompt_eval_ms": 356.14,
+      "total_time_ms": 1239.44,
+      "note": "Approximate distance; a couple = roughly 2",
+      "matched_reject": [],
+      "matched_accept": [
+        "kilómetros",
+        "carretera"
+      ]
+    },
+    {
+      "id": 119,
+      "source": "I was gonna go but then it started raining so I just stayed in and watched Netflix",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "multi_clause",
+      "difficulty": "medium",
+      "translation": "私は行こうと思っていましたが、その後雨が降ったので、家にいてNetflixを観ることにしました。",
+      "verdict": "PASS",
+      "tokens_per_sec": 25.5,
+      "prompt_eval_ms": 450.08,
+      "total_time_ms": 2042.72,
+      "note": "Multi-clause casual speech with contractions",
+      "matched_reject": [],
+      "matched_accept": [
+        "雨",
+        "Netflix",
+        "家"
+      ]
+    },
+    {
+      "id": 120,
+      "source": "If you're coming from downtown take the highway otherwise surface streets are fine",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "multi_clause",
+      "difficulty": "medium",
+      "translation": "如果您是从市中心来，请走高速公路；否则，普通道路也可以。",
+      "verdict": "PASS",
+      "tokens_per_sec": 27.58,
+      "prompt_eval_ms": 413.38,
+      "total_time_ms": 1546.74,
+      "note": "Run-on directions with conditional",
+      "matched_reject": [],
+      "matched_accept": [
+        "市中心",
+        "高速",
+        "走"
+      ]
+    },
+    {
+      "id": 121,
+      "source": "Tell him I said thanks but I already ate",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "multi_clause",
+      "difficulty": "easy",
+      "translation": "Dile que le dije que gracias, pero ya comí.",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.47,
+      "prompt_eval_ms": 380.36,
+      "total_time_ms": 1357.95,
+      "note": "Indirect speech with two clauses",
+      "matched_reject": [],
+      "matched_accept": [
+        "gracias",
+        "comí",
+        "dile",
+        "ya comí"
+      ]
+    },
+    {
+      "id": 122,
+      "source": "She texted me saying she's running late because her Uber got lost so I told her to just meet us there",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "multi_clause",
+      "difficulty": "medium",
+      "translation": "Elle m'a envoyé un SMS pour me dire qu'elle était en retard parce que son Uber s'était perdu, alors je lui ai dit de se présenter chez nous.",
+      "verdict": "PASS",
+      "tokens_per_sec": 24.39,
+      "prompt_eval_ms": 435.61,
+      "total_time_ms": 2478.42,
+      "note": "Complex multi-clause with modern references",
+      "matched_reject": [],
+      "matched_accept": [
+        "retard",
+        "Uber",
+        "perdu"
+      ]
+    },
+    {
+      "id": 123,
+      "source": "I thought I lost my wallet but it was just in my other jacket the whole time so that was a relief",
+      "source_lang": "en",
+      "target_lang": "de",
+      "category": "multi_clause",
+      "difficulty": "medium",
+      "translation": "Ich dachte, ich hätte mein Portemonnaie verloren, aber es war die ganze Zeit einfach nur in meiner anderen Jacke, was eine Erleichterung war.",
+      "verdict": "PASS",
+      "tokens_per_sec": 24.42,
+      "prompt_eval_ms": 396.82,
+      "total_time_ms": 2431.39,
+      "note": "Narrative with emotional resolution",
+      "matched_reject": [],
+      "matched_accept": [
+        "Jacke",
+        "Erleichterung"
+      ]
+    },
+    {
+      "id": 124,
+      "source": "The thing is I want to go but I also don't want to deal with the traffic and parking situation downtown",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "multi_clause",
+      "difficulty": "medium",
+      "translation": "사실 저는 가고 싶지만, 동시에 시내 교통 및 주차 문제에 대한 번거로움을 피하고 싶습니다.",
+      "verdict": "PASS",
+      "tokens_per_sec": 23.6,
+      "prompt_eval_ms": 418.47,
+      "total_time_ms": 2157.11,
+      "note": "Expressing internal conflict with complex structure",
+      "matched_reject": [],
+      "matched_accept": [
+        "가고 싶",
+        "교통",
+        "주차"
+      ]
+    },
+    {
+      "id": 125,
+      "source": "Long story short, he quit his job, moved to Bali, and started a surf school",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "multi_clause",
+      "difficulty": "medium",
+      "translation": "要するに、彼は仕事を辞め、バリ島に移住し、サーフスクールを始めた。",
+      "verdict": "PASS",
+      "tokens_per_sec": 26.17,
+      "prompt_eval_ms": 423.93,
+      "total_time_ms": 1737.84,
+      "note": "Long story short = in summary; multi-event narrative",
+      "matched_reject": [],
+      "matched_accept": [
+        "仕事を辞め",
+        "バリ",
+        "サーフ"
+      ]
+    },
+    {
+      "id": 126,
+      "source": "So basically what happened was the meeting got pushed back to Friday which means I'm free Thursday if you want to grab lunch",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "multi_clause",
+      "difficulty": "medium",
+      "translation": "所以基本上，会议被推迟到周五，这意味着如果你想周四一起吃午饭，我可以。",
+      "verdict": "PASS",
+      "tokens_per_sec": 26.17,
+      "prompt_eval_ms": 417.54,
+      "total_time_ms": 1804.78,
+      "note": "Complex scheduling narrative with invitation",
+      "matched_reject": [],
+      "matched_accept": [
+        "会议",
+        "周五",
+        "午饭"
+      ]
+    },
+    {
+      "id": 127,
+      "source": "Where is the bathroom?",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "food_ordering",
+      "difficulty": "easy",
+      "translation": "¿Dónde está el baño?",
+      "verdict": "PASS",
+      "tokens_per_sec": 27.24,
+      "prompt_eval_ms": 364.51,
+      "total_time_ms": 1033.6,
+      "note": "Basic travel phrase",
+      "matched_reject": [],
+      "matched_accept": [
+        "baño"
+      ]
+    },
+    {
+      "id": 128,
+      "source": "Thank you very much",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "polite_indirect",
+      "difficulty": "easy",
+      "translation": "大変ありがとうございます",
+      "verdict": "PASS",
+      "tokens_per_sec": 31.97,
+      "prompt_eval_ms": 303.29,
+      "total_time_ms": 763.5,
+      "note": "Basic politeness",
+      "matched_reject": [],
+      "matched_accept": [
+        "ありがとう"
+      ]
+    },
+    {
+      "id": 129,
+      "source": "How much does this cost?",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "travel",
+      "difficulty": "easy",
+      "translation": "这多少钱？",
+      "verdict": "PASS",
+      "tokens_per_sec": 34.25,
+      "prompt_eval_ms": 282.24,
+      "total_time_ms": 783.84,
+      "note": "Basic shopping phrase",
+      "matched_reject": [],
+      "matched_accept": [
+        "多少钱"
+      ]
+    },
+    {
+      "id": 130,
+      "source": "I don't speak Japanese very well",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "polite_indirect",
+      "difficulty": "easy",
+      "translation": "私は日本語をあまりうまく話せません",
+      "verdict": "PASS",
+      "tokens_per_sec": 27.46,
+      "prompt_eval_ms": 297.38,
+      "total_time_ms": 953.17,
+      "note": "Self-deprecating language ability statement",
+      "matched_reject": [],
+      "matched_accept": [
+        "日本語",
+        "話せ"
+      ]
+    },
+    {
+      "id": 131,
+      "source": "Could you speak more slowly please?",
+      "source_lang": "en",
+      "target_lang": "de",
+      "category": "polite_indirect",
+      "difficulty": "easy",
+      "translation": "Könnten Sie bitte langsamer sprechen?",
+      "verdict": "PASS",
+      "tokens_per_sec": 26.57,
+      "prompt_eval_ms": 303.1,
+      "total_time_ms": 1242.85,
+      "note": "Common traveler request",
+      "matched_reject": [],
+      "matched_accept": [
+        "langsam",
+        "bitte",
+        "sprechen"
+      ]
+    },
+    {
+      "id": 132,
+      "source": "I'd like to make a reservation for two",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "food_ordering",
+      "difficulty": "easy",
+      "translation": "J'aimerais faire une réservation pour deux personnes.",
+      "verdict": "PASS",
+      "tokens_per_sec": 26.37,
+      "prompt_eval_ms": 415.82,
+      "total_time_ms": 1504.49,
+      "note": "Restaurant reservation",
+      "matched_reject": [],
+      "matched_accept": [
+        "réservation",
+        "deux",
+        "personnes"
+      ]
+    },
+    {
+      "id": 133,
+      "source": "The weather is beautiful today",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "casual_speech",
+      "difficulty": "easy",
+      "translation": "오늘 날씨가 매우 좋습니다.",
+      "verdict": "PASS",
+      "tokens_per_sec": 28.33,
+      "prompt_eval_ms": 324.77,
+      "total_time_ms": 1025.22,
+      "note": "Basic small talk",
+      "matched_reject": [],
+      "matched_accept": [
+        "날씨",
+        "좋"
+      ]
+    },
+    {
+      "id": 134,
+      "source": "What time does the store close?",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "travel",
+      "difficulty": "easy",
+      "translation": "¿A qué hora cierra la tienda?",
+      "verdict": "PASS",
+      "tokens_per_sec": 33.3,
+      "prompt_eval_ms": 286.44,
+      "total_time_ms": 981.91,
+      "note": "Basic practical question",
+      "matched_reject": [],
+      "matched_accept": [
+        "hora",
+        "cierra",
+        "tienda"
+      ]
+    },
+    {
+      "id": 135,
+      "source": "I'm looking for a gift for my friend",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "travel",
+      "difficulty": "easy",
+      "translation": "私は友人のためのプレゼントを探しています",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.68,
+      "prompt_eval_ms": 383.63,
+      "total_time_ms": 1022.57,
+      "note": "Shopping situation",
+      "matched_reject": [],
+      "matched_accept": [
+        "プレゼント",
+        "探して"
+      ]
+    },
+    {
+      "id": 136,
+      "source": "Let's play pickup basketball",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "さあ、バスケットボールをしましょう",
+      "verdict": "PASS",
+      "tokens_per_sec": 28.09,
+      "prompt_eval_ms": 301.08,
+      "total_time_ms": 1221.25,
+      "note": "Same idiom from MASTER_DESIGN.md, Japanese target",
+      "matched_reject": [],
+      "matched_accept": [
+        "バスケ",
+        "バスケットボール"
+      ]
+    },
+    {
+      "id": 137,
+      "source": "Let's play pickup basketball",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "우리 농구 한 판 치자",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.15,
+      "prompt_eval_ms": 329.44,
+      "total_time_ms": 1122.93,
+      "note": "Same idiom from MASTER_DESIGN.md, Korean target",
+      "matched_reject": [],
+      "matched_accept": [
+        "농구"
+      ]
+    },
+    {
+      "id": 138,
+      "source": "No cap, that's fire",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "modern_slang",
+      "difficulty": "hard",
+      "translation": "没问题，这太棒了",
+      "verdict": "PASS",
+      "tokens_per_sec": 32.14,
+      "prompt_eval_ms": 277.26,
+      "total_time_ms": 1002.78,
+      "note": "Combined slang: no lie, that's amazing",
+      "matched_reject": [],
+      "matched_accept": [
+        "太棒了"
+      ]
+    },
+    {
+      "id": 139,
+      "source": "It cost an arm and a leg",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "这花费了巨资",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 33.49,
+      "prompt_eval_ms": 295.63,
+      "total_time_ms": 877.2,
+      "note": "Very expensive idiom",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 140,
+      "source": "I need to blow off some steam",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "私は少し気分転換したい",
+      "verdict": "PASS",
+      "tokens_per_sec": 32.25,
+      "prompt_eval_ms": 300.27,
+      "total_time_ms": 919.42,
+      "note": "Blow off steam = release stress/frustration",
+      "matched_reject": [],
+      "matched_accept": [
+        "気分転換"
+      ]
+    },
+    {
+      "id": 141,
+      "source": "We pulled an all-nighter",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "casual_speech",
+      "difficulty": "medium",
+      "translation": "Nos quedamos despiertos toda la noche",
+      "verdict": "PASS",
+      "tokens_per_sec": 29.61,
+      "prompt_eval_ms": 316.24,
+      "total_time_ms": 1023.01,
+      "note": "All-nighter = stayed up all night working/studying",
+      "matched_reject": [],
+      "matched_accept": [
+        "toda la noche"
+      ]
+    },
+    {
+      "id": 142,
+      "source": "The project is on the back burner for now",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "workplace",
+      "difficulty": "hard",
+      "translation": "目前该项目处于搁置状态。",
+      "verdict": "PASS",
+      "tokens_per_sec": 28.79,
+      "prompt_eval_ms": 413.15,
+      "total_time_ms": 1076.86,
+      "note": "Back burner = low priority, not actively working on it",
+      "matched_reject": [],
+      "matched_accept": [
+        "搁置"
+      ]
+    },
+    {
+      "id": 143,
+      "source": "She really threw me under the bus",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "workplace",
+      "difficulty": "hard",
+      "translation": "그녀는 정말로 나를 희생양으로 삼았다.",
+      "verdict": "PASS",
+      "tokens_per_sec": 27.42,
+      "prompt_eval_ms": 310.52,
+      "total_time_ms": 1365.13,
+      "note": "Threw under the bus = blamed me to save themselves",
+      "matched_reject": [],
+      "matched_accept": [
+        "희생양"
+      ]
+    },
+    {
+      "id": 144,
+      "source": "I'm on the fence about it",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "context_dependent",
+      "difficulty": "hard",
+      "translation": "Je suis indécis(e) à ce sujet.",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.54,
+      "prompt_eval_ms": 324.17,
+      "total_time_ms": 1445.38,
+      "note": "On the fence = undecided",
+      "matched_reject": [],
+      "matched_accept": [
+        "indécis"
+      ]
+    },
+    {
+      "id": 145,
+      "source": "That went over my head",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "context_dependent",
+      "difficulty": "hard",
+      "translation": "それは私の理解を超えていました",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 31.83,
+      "prompt_eval_ms": 286.52,
+      "total_time_ms": 1047.11,
+      "note": "Went over my head = I didn't understand it",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 146,
+      "source": "We're in the same boat",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "idioms",
+      "difficulty": "medium",
+      "translation": "我们处境相同",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.91,
+      "prompt_eval_ms": 280.8,
+      "total_time_ms": 840.43,
+      "note": "Same boat = same situation; Chinese has a similar idiom 同舟共济",
+      "matched_reject": [],
+      "matched_accept": [
+        "处境相同"
+      ]
+    },
+    {
+      "id": 147,
+      "source": "Can I bum a cigarette?",
+      "source_lang": "en",
+      "target_lang": "de",
+      "category": "casual_speech",
+      "difficulty": "hard",
+      "translation": "Kann ich mir ein Zigarettenpapier leihen?",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.59,
+      "prompt_eval_ms": 287.68,
+      "total_time_ms": 1115.31,
+      "note": "Bum = ask for / borrow casually (not the noun)",
+      "matched_reject": [],
+      "matched_accept": [
+        "Zigarette"
+      ]
+    },
+    {
+      "id": 148,
+      "source": "He's a couch potato",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "彼はソファで一日中座って過ごす人だ",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 29.54,
+      "prompt_eval_ms": 300.84,
+      "total_time_ms": 1211.8,
+      "note": "Couch potato = lazy person who watches TV all day",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 149,
+      "source": "She has a green thumb",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "그녀는 식물을 키우는 데 능숙하다.",
+      "verdict": "PASS",
+      "tokens_per_sec": 29.65,
+      "prompt_eval_ms": 309.71,
+      "total_time_ms": 1192.77,
+      "note": "Green thumb = good at gardening",
+      "matched_reject": [],
+      "matched_accept": [
+        "식물"
+      ]
+    },
+    {
+      "id": 150,
+      "source": "It's not rocket science",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "idioms",
+      "difficulty": "medium",
+      "translation": "No es algo muy complicado.",
+      "verdict": "PASS",
+      "tokens_per_sec": 29.34,
+      "prompt_eval_ms": 298.3,
+      "total_time_ms": 979.74,
+      "note": "Not rocket science = it's not that complicated",
+      "matched_reject": [],
+      "matched_accept": [
+        "complicado"
+      ]
+    },
+    {
+      "id": 151,
+      "source": "The early bird catches the worm",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "idioms",
+      "difficulty": "medium",
+      "translation": "捷足先登",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 30.06,
+      "prompt_eval_ms": 311.25,
+      "total_time_ms": 989.08,
+      "note": "Proverb about being early; Chinese has similar proverb",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 152,
+      "source": "Stop being so extra",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "modern_slang",
+      "difficulty": "hard",
+      "translation": "Arrête d'être aussi exagéré(e)",
+      "verdict": "PASS",
+      "tokens_per_sec": 32.52,
+      "prompt_eval_ms": 273.69,
+      "total_time_ms": 1055.67,
+      "note": "Extra = over the top, dramatic",
+      "matched_reject": [],
+      "matched_accept": [
+        "exagér"
+      ]
+    },
+    {
+      "id": 153,
+      "source": "He's such a clout chaser",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "modern_slang",
+      "difficulty": "hard",
+      "translation": "그는 인기를 쫓는 사람이다.",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.45,
+      "prompt_eval_ms": 291.5,
+      "total_time_ms": 1104.16,
+      "note": "Clout chaser = someone who seeks attention/fame",
+      "matched_reject": [],
+      "matched_accept": [
+        "인기"
+      ]
+    },
+    {
+      "id": 154,
+      "source": "We need a bigger table, we're a party of six",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "food_ordering",
+      "difficulty": "medium",
+      "translation": "私達はより大きなテーブルが必要で、人数は6人です。",
+      "verdict": "PASS",
+      "tokens_per_sec": 27.26,
+      "prompt_eval_ms": 412.5,
+      "total_time_ms": 1431.41,
+      "note": "Party = group of people (not celebration)",
+      "matched_reject": [],
+      "matched_accept": [
+        "6人",
+        "テーブル"
+      ]
+    },
+    {
+      "id": 155,
+      "source": "My flight got bumped to tomorrow",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "travel",
+      "difficulty": "medium",
+      "translation": "我的航班被延至明天",
+      "verdict": "PASS",
+      "tokens_per_sec": 27.65,
+      "prompt_eval_ms": 349.59,
+      "total_time_ms": 994.44,
+      "note": "Bumped = rescheduled/moved",
+      "matched_reject": [],
+      "matched_accept": [
+        "航班",
+        "明天"
+      ]
+    },
+    {
+      "id": 156,
+      "source": "Let me sleep on it",
+      "source_lang": "en",
+      "target_lang": "de",
+      "category": "context_dependent",
+      "difficulty": "hard",
+      "translation": "Lass mich darüber nachdenken",
+      "verdict": "PASS",
+      "tokens_per_sec": 33.51,
+      "prompt_eval_ms": 289.81,
+      "total_time_ms": 902.76,
+      "note": "Sleep on it = think about it overnight before deciding. German actually uses 'darüber schlafen' similarly",
+      "matched_reject": [],
+      "matched_accept": [
+        "nachdenken"
+      ]
+    },
+    {
+      "id": 157,
+      "source": "She's a breath of fresh air",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "Ella es un soplo de aire fresco.",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.12,
+      "prompt_eval_ms": 305.26,
+      "total_time_ms": 995.85,
+      "note": "Means someone who is refreshingly different. Spanish uses 'aire fresco' similarly",
+      "matched_reject": [],
+      "matched_accept": [
+        "aire fresco"
+      ]
+    },
+    {
+      "id": 158,
+      "source": "I'm pulling your leg",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "我在跟你开玩笑",
+      "verdict": "PASS",
+      "tokens_per_sec": 32.47,
+      "prompt_eval_ms": 291.09,
+      "total_time_ms": 883.33,
+      "note": "Pulling your leg = joking with you",
+      "matched_reject": [],
+      "matched_accept": [
+        "开玩笑"
+      ]
+    },
+    {
+      "id": 159,
+      "source": "Don't throw the baby out with the bathwater",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "不要に物を捨ててしまうこと",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 28.61,
+      "prompt_eval_ms": 395.63,
+      "total_time_ms": 1155.0,
+      "note": "Don't discard the good along with the bad",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 160,
+      "source": "I'm burnt out from work",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "emotional",
+      "difficulty": "medium",
+      "translation": "저는 일로 지쳤어요",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 32.55,
+      "prompt_eval_ms": 297.09,
+      "total_time_ms": 939.82,
+      "note": "Burnt out = exhausted from overwork",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 161,
+      "source": "Good morning. We have a meeting at 3 PM today.",
+      "source_lang": "en",
+      "target_lang": "de",
+      "category": "workplace",
+      "difficulty": "easy",
+      "translation": "Guten Morgen. Wir haben heute um 15:00 Uhr ein Treffen.",
+      "verdict": "PASS",
+      "tokens_per_sec": 25.32,
+      "prompt_eval_ms": 417.31,
+      "total_time_ms": 1561.14,
+      "note": "Straightforward professional communication",
+      "matched_reject": [],
+      "matched_accept": [
+        "Guten Morgen",
+        "Treffen"
+      ]
+    },
+    {
+      "id": 162,
+      "source": "Please send me the report by end of day",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "workplace",
+      "difficulty": "easy",
+      "translation": "どうか、本日中にレポートをお送りください。",
+      "verdict": "PASS",
+      "tokens_per_sec": 28.4,
+      "prompt_eval_ms": 411.59,
+      "total_time_ms": 1233.97,
+      "note": "Standard workplace request",
+      "matched_reject": [],
+      "matched_accept": [
+        "レポート"
+      ]
+    },
+    {
+      "id": 163,
+      "source": "Excuse me, is this seat taken?",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "polite_indirect",
+      "difficulty": "easy",
+      "translation": "Excusez-moi, cette place est-elle occupée ?",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.78,
+      "prompt_eval_ms": 304.41,
+      "total_time_ms": 1154.2,
+      "note": "Basic polite question",
+      "matched_reject": [],
+      "matched_accept": [
+        "excusez",
+        "place",
+        "occupé"
+      ]
+    },
+    {
+      "id": 164,
+      "source": "I need to call in sick today",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "workplace",
+      "difficulty": "medium",
+      "translation": "我今天需要请假",
+      "verdict": "PASS",
+      "tokens_per_sec": 32.61,
+      "prompt_eval_ms": 307.3,
+      "total_time_ms": 889.29,
+      "note": "Call in sick = notify work you can't come due to illness",
+      "matched_reject": [],
+      "matched_accept": [
+        "请假"
+      ]
+    },
+    {
+      "id": 165,
+      "source": "We should carpool to save gas",
+      "source_lang": "en",
+      "target_lang": "ko",
+      "category": "casual_speech",
+      "difficulty": "medium",
+      "translation": "우리는 기름을 절약하기 위해 함께 차를 타야 합니다.",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 28.66,
+      "prompt_eval_ms": 306.48,
+      "total_time_ms": 1292.04,
+      "note": "Carpool = share a car ride",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 166,
+      "source": "She's the GOAT",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "modern_slang",
+      "difficulty": "hard",
+      "translation": "Ella es la mejor de todas",
+      "verdict": "PASS",
+      "tokens_per_sec": 31.09,
+      "prompt_eval_ms": 295.31,
+      "total_time_ms": 1408.18,
+      "note": "GOAT = Greatest Of All Time",
+      "matched_reject": [],
+      "matched_accept": [
+        "mejor"
+      ]
+    },
+    {
+      "id": 167,
+      "source": "That meeting was a total waste of time, we didn't accomplish anything and now I have to stay late to finish my actual work",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "multi_clause",
+      "difficulty": "medium",
+      "translation": "Cette réunion a été une perte de temps totale, nous n'avons rien accompli et maintenant je dois rester tard pour terminer mon travail réel.",
+      "verdict": "PASS",
+      "tokens_per_sec": 19.14,
+      "prompt_eval_ms": 416.58,
+      "total_time_ms": 2504.66,
+      "note": "Workplace frustration expressed in complex multi-clause",
+      "matched_reject": [],
+      "matched_accept": [
+        "réunion",
+        "perte de temps",
+        "rester tard",
+        "travail"
+      ]
+    },
+    {
+      "id": 168,
+      "source": "My ride or die since kindergarten",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "modern_slang",
+      "difficulty": "hard",
+      "translation": "幼い頃からずっと、私の親友",
+      "verdict": "PASS",
+      "tokens_per_sec": 30.06,
+      "prompt_eval_ms": 312.57,
+      "total_time_ms": 1210.2,
+      "note": "Ride or die = loyal best friend through anything",
+      "matched_reject": [],
+      "matched_accept": [
+        "親友"
+      ]
+    },
+    {
+      "id": 169,
+      "source": "He's got butter fingers",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "他总是弄丢东西",
+      "verdict": "SOFT_PASS",
+      "tokens_per_sec": 29.1,
+      "prompt_eval_ms": 295.39,
+      "total_time_ms": 1072.66,
+      "note": "Butter fingers = clumsy, drops things easily",
+      "matched_reject": [],
+      "matched_accept": []
+    },
+    {
+      "id": 170,
+      "source": "I'm walking on eggshells around her",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "idioms",
+      "difficulty": "hard",
+      "translation": "Je fais attention à ne pas la contrarier.",
+      "verdict": "PASS",
+      "tokens_per_sec": 20.66,
+      "prompt_eval_ms": 384.4,
+      "total_time_ms": 1749.54,
+      "note": "Walking on eggshells = being very careful to not upset someone. French 'marcher sur des œufs' is equivalent",
+      "matched_reject": [],
+      "matched_accept": [
+        "attention"
+      ]
+    }
+  ]
+}

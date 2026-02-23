@@ -1,0 +1,188 @@
+{
+  "" : {
+    "diagnostics" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationApp-master.dia",
+    "emit-module-dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationApp-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationApp-master-emit-module.dia",
+    "swift-dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationApp-master.swiftdeps"
+  },
+  "/Users/nicholasbardy/git/translate_app/TranslationApp/TranslationApp/App/ContentView.swift" : {
+    "const-values" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/nicholasbardy/git/translate_app/TranslationApp/TranslationApp/App/TranslationApp.swift" : {
+    "const-values" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationApp.swiftconstvalues",
+    "dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationApp.d",
+    "diagnostics" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationApp.dia",
+    "index-unit-output-path" : "/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationApp.o",
+    "llvm-bc" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationApp.bc",
+    "object" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationApp.o",
+    "swift-dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationApp.swiftdeps",
+    "swiftmodule" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationApp~partial.swiftmodule"
+  },
+  "/Users/nicholasbardy/git/translate_app/TranslationApp/TranslationApp/Core/HapticManager.swift" : {
+    "const-values" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/HapticManager.swiftconstvalues",
+    "dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/HapticManager.d",
+    "diagnostics" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/HapticManager.dia",
+    "index-unit-output-path" : "/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/HapticManager.o",
+    "llvm-bc" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/HapticManager.bc",
+    "object" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/HapticManager.o",
+    "swift-dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/HapticManager.swiftdeps",
+    "swiftmodule" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/HapticManager~partial.swiftmodule"
+  },
+  "/Users/nicholasbardy/git/translate_app/TranslationApp/TranslationApp/Core/LlamaContext.swift" : {
+    "const-values" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LlamaContext.swiftconstvalues",
+    "dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LlamaContext.d",
+    "diagnostics" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LlamaContext.dia",
+    "index-unit-output-path" : "/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LlamaContext.o",
+    "llvm-bc" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LlamaContext.bc",
+    "object" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LlamaContext.o",
+    "swift-dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LlamaContext.swiftdeps",
+    "swiftmodule" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LlamaContext~partial.swiftmodule"
+  },
+  "/Users/nicholasbardy/git/translate_app/TranslationApp/TranslationApp/Core/LocationService.swift" : {
+    "const-values" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LocationService.swiftconstvalues",
+    "dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LocationService.d",
+    "diagnostics" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LocationService.dia",
+    "index-unit-output-path" : "/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LocationService.o",
+    "llvm-bc" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LocationService.bc",
+    "object" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LocationService.o",
+    "swift-dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LocationService.swiftdeps",
+    "swiftmodule" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LocationService~partial.swiftmodule"
+  },
+  "/Users/nicholasbardy/git/translate_app/TranslationApp/TranslationApp/Core/ModelResourceManager.swift" : {
+    "const-values" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ModelResourceManager.swiftconstvalues",
+    "dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ModelResourceManager.d",
+    "diagnostics" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ModelResourceManager.dia",
+    "index-unit-output-path" : "/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ModelResourceManager.o",
+    "llvm-bc" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ModelResourceManager.bc",
+    "object" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ModelResourceManager.o",
+    "swift-dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ModelResourceManager.swiftdeps",
+    "swiftmodule" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ModelResourceManager~partial.swiftmodule"
+  },
+  "/Users/nicholasbardy/git/translate_app/TranslationApp/TranslationApp/Core/Models.swift" : {
+    "const-values" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/Models.swiftconstvalues",
+    "dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/Models.d",
+    "diagnostics" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/Models.dia",
+    "index-unit-output-path" : "/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/Models.o",
+    "llvm-bc" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/Models.bc",
+    "object" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/Models.o",
+    "swift-dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/Models.swiftdeps",
+    "swiftmodule" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/Models~partial.swiftmodule"
+  },
+  "/Users/nicholasbardy/git/translate_app/TranslationApp/TranslationApp/Core/TranslateGemmaRunner.swift" : {
+    "const-values" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslateGemmaRunner.swiftconstvalues",
+    "dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslateGemmaRunner.d",
+    "diagnostics" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslateGemmaRunner.dia",
+    "index-unit-output-path" : "/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslateGemmaRunner.o",
+    "llvm-bc" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslateGemmaRunner.bc",
+    "object" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslateGemmaRunner.o",
+    "swift-dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslateGemmaRunner.swiftdeps",
+    "swiftmodule" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslateGemmaRunner~partial.swiftmodule"
+  },
+  "/Users/nicholasbardy/git/translate_app/TranslationApp/TranslationApp/Core/TranslationViewModel.swift" : {
+    "const-values" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationViewModel.swiftconstvalues",
+    "dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationViewModel.d",
+    "diagnostics" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationViewModel.dia",
+    "index-unit-output-path" : "/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationViewModel.o",
+    "llvm-bc" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationViewModel.bc",
+    "object" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationViewModel.o",
+    "swift-dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationViewModel.swiftdeps",
+    "swiftmodule" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationViewModel~partial.swiftmodule"
+  },
+  "/Users/nicholasbardy/git/translate_app/TranslationApp/TranslationApp/Core/WhisperRunner.swift" : {
+    "const-values" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/WhisperRunner.swiftconstvalues",
+    "dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/WhisperRunner.d",
+    "diagnostics" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/WhisperRunner.dia",
+    "index-unit-output-path" : "/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/WhisperRunner.o",
+    "llvm-bc" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/WhisperRunner.bc",
+    "object" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/WhisperRunner.o",
+    "swift-dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/WhisperRunner.swiftdeps",
+    "swiftmodule" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/WhisperRunner~partial.swiftmodule"
+  },
+  "/Users/nicholasbardy/git/translate_app/TranslationApp/TranslationApp/UI/ErrorBanner.swift" : {
+    "const-values" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ErrorBanner.swiftconstvalues",
+    "dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ErrorBanner.d",
+    "diagnostics" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ErrorBanner.dia",
+    "index-unit-output-path" : "/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ErrorBanner.o",
+    "llvm-bc" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ErrorBanner.bc",
+    "object" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ErrorBanner.o",
+    "swift-dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ErrorBanner.swiftdeps",
+    "swiftmodule" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ErrorBanner~partial.swiftmodule"
+  },
+  "/Users/nicholasbardy/git/translate_app/TranslationApp/TranslationApp/UI/HistoryView.swift" : {
+    "const-values" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/HistoryView.swiftconstvalues",
+    "dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/HistoryView.d",
+    "diagnostics" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/HistoryView.dia",
+    "index-unit-output-path" : "/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/HistoryView.o",
+    "llvm-bc" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/HistoryView.bc",
+    "object" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/HistoryView.o",
+    "swift-dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/HistoryView.swiftdeps",
+    "swiftmodule" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/HistoryView~partial.swiftmodule"
+  },
+  "/Users/nicholasbardy/git/translate_app/TranslationApp/TranslationApp/UI/LanguageSelectionView.swift" : {
+    "const-values" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LanguageSelectionView.swiftconstvalues",
+    "dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LanguageSelectionView.d",
+    "diagnostics" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LanguageSelectionView.dia",
+    "index-unit-output-path" : "/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LanguageSelectionView.o",
+    "llvm-bc" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LanguageSelectionView.bc",
+    "object" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LanguageSelectionView.o",
+    "swift-dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LanguageSelectionView.swiftdeps",
+    "swiftmodule" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/LanguageSelectionView~partial.swiftmodule"
+  },
+  "/Users/nicholasbardy/git/translate_app/TranslationApp/TranslationApp/UI/ModelDownloadView.swift" : {
+    "const-values" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ModelDownloadView.swiftconstvalues",
+    "dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ModelDownloadView.d",
+    "diagnostics" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ModelDownloadView.dia",
+    "index-unit-output-path" : "/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ModelDownloadView.o",
+    "llvm-bc" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ModelDownloadView.bc",
+    "object" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ModelDownloadView.o",
+    "swift-dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ModelDownloadView.swiftdeps",
+    "swiftmodule" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/ModelDownloadView~partial.swiftmodule"
+  },
+  "/Users/nicholasbardy/git/translate_app/TranslationApp/TranslationApp/UI/RotatingLanguageText.swift" : {
+    "const-values" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/RotatingLanguageText.swiftconstvalues",
+    "dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/RotatingLanguageText.d",
+    "diagnostics" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/RotatingLanguageText.dia",
+    "index-unit-output-path" : "/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/RotatingLanguageText.o",
+    "llvm-bc" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/RotatingLanguageText.bc",
+    "object" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/RotatingLanguageText.o",
+    "swift-dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/RotatingLanguageText.swiftdeps",
+    "swiftmodule" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/RotatingLanguageText~partial.swiftmodule"
+  },
+  "/Users/nicholasbardy/git/translate_app/TranslationApp/TranslationApp/UI/SpeakButton.swift" : {
+    "const-values" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/SpeakButton.swiftconstvalues",
+    "dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/SpeakButton.d",
+    "diagnostics" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/SpeakButton.dia",
+    "index-unit-output-path" : "/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/SpeakButton.o",
+    "llvm-bc" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/SpeakButton.bc",
+    "object" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/SpeakButton.o",
+    "swift-dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/SpeakButton.swiftdeps",
+    "swiftmodule" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/SpeakButton~partial.swiftmodule"
+  },
+  "/Users/nicholasbardy/git/translate_app/TranslationApp/TranslationApp/UI/TopBarView.swift" : {
+    "const-values" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TopBarView.swiftconstvalues",
+    "dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TopBarView.d",
+    "diagnostics" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TopBarView.dia",
+    "index-unit-output-path" : "/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TopBarView.o",
+    "llvm-bc" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TopBarView.bc",
+    "object" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TopBarView.o",
+    "swift-dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TopBarView.swiftdeps",
+    "swiftmodule" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TopBarView~partial.swiftmodule"
+  },
+  "/Users/nicholasbardy/git/translate_app/TranslationApp/TranslationApp/UI/TranslationCard.swift" : {
+    "const-values" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationCard.swiftconstvalues",
+    "dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationCard.d",
+    "diagnostics" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationCard.dia",
+    "index-unit-output-path" : "/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationCard.o",
+    "llvm-bc" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationCard.bc",
+    "object" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationCard.o",
+    "swift-dependencies" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationCard.swiftdeps",
+    "swiftmodule" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/TranslationApp.build/Debug-iphonesimulator/TranslationApp.build/Objects-normal/arm64/TranslationCard~partial.swiftmodule"
+  }
+}

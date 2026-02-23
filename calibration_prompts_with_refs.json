@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "source": "Hello, how are you?",
+    "source_lang": "en",
+    "target_lang": "es",
+    "category": "informal_greeting",
+    "reference": "Hola, como estas?"
+  },
+  {
+    "id": 2,
+    "source": "Where is the nearest train station?",
+    "source_lang": "en",
+    "target_lang": "ja",
+    "category": "travel_directions",
+    "reference": "最寄りの駅はどこですか?"
+  },
+  {
+    "id": 3,
+    "source": "I would like to order the chicken with rice, please.",
+    "source_lang": "en",
+    "target_lang": "fr",
+    "category": "restaurant",
+    "reference": "Je voudrais commander le poulet avec du riz, s'il vous plait."
+  },
+  {
+    "id": 4,
+    "source": "Can you help me find my hotel?",
+    "source_lang": "en",
+    "target_lang": "de",
+    "category": "travel_assistance",
+    "reference": "Konnen Sie mir helfen, mein Hotel zu finden?"
+  },
+  {
+    "id": 5,
+    "source": "The weather is beautiful today.",
+    "source_lang": "en",
+    "target_lang": "it",
+    "category": "casual_conversation",
+    "reference": "Il tempo e bellissimo oggi."
+  },
+  {
+    "id": 6,
+    "source": "How much does this cost?",
+    "source_lang": "en",
+    "target_lang": "zh",
+    "category": "shopping",
+    "reference": "这个多少钱?"
+  },
+  {
+    "id": 7,
+    "source": "Excuse me, I don't understand. Could you speak more slowly?",
+    "source_lang": "en",
+    "target_lang": "pt",
+    "category": "clarification",
+    "reference": "Desculpe, eu nao entendo. Voce poderia falar mais devagar?"
+  },
+  {
+    "id": 8,
+    "source": "I have a reservation under the name Smith.",
+    "source_lang": "en",
+    "target_lang": "es",
+    "category": "formal_hotel",
+    "reference": "Tengo una reservacion a nombre de Smith."
+  },
+  {
+    "id": 9,
+    "source": "Thank you very much for your help!",
+    "source_lang": "en",
+    "target_lang": "ja",
+    "category": "gratitude",
+    "reference": "助けてくれてありがとうございます!"
+  },
+  {
+    "id": 10,
+    "source": "Is there a pharmacy nearby?",
+    "source_lang": "en",
+    "target_lang": "fr",
+    "category": "health",
+    "reference": "Y a-t-il une pharmacie a proximite?"
+  },
+  {
+    "id": 11,
+    "source": "My phone battery is dead. Can I charge it here?",
+    "source_lang": "en",
+    "target_lang": "de",
+    "category": "technical_request",
+    "reference": "Mein Handy-Akku ist leer. Kann ich es hier aufladen?"
+  },
+  {
+    "id": 12,
+    "source": "I am allergic to peanuts.",
+    "source_lang": "en",
+    "target_lang": "it",
+    "category": "health_dietary",
+    "reference": "Sono allergico alle arachidi."
+  },
+  {
+    "id": 13,
+    "source": "What time does the museum close?",
+    "source_lang": "en",
+    "target_lang": "es",
+    "category": "tourism",
+    "reference": "A que hora cierra el museo?"
+  },
+  {
+    "id": 14,
+    "source": "Could you recommend a good local restaurant?",
+    "source_lang": "en",
+    "target_lang": "ja",
+    "category": "recommendation",
+    "reference": "おすすめの地元のレストランはありますか?"
+  },
+  {
+    "id": 15,
+    "source": "I lost my passport. Where is the embassy?",
+    "source_lang": "en",
+    "target_lang": "fr",
+    "category": "emergency",
+    "reference": "J'ai perdu mon passeport. Ou se trouve l'ambassade?"
+  },
+  {
+    "id": 16,
+    "source": "This is delicious! What is it called?",
+    "source_lang": "en",
+    "target_lang": "zh",
+    "category": "food_appreciation",
+    "reference": "这很好吃!这叫什么?"
+  },
+  {
+    "id": 17,
+    "source": "I need to catch a flight at 3 PM.",
+    "source_lang": "en",
+    "target_lang": "de",
+    "category": "travel_urgency",
+    "reference": "Ich muss um 15 Uhr einen Flug erwischen."
+  },
+  {
+    "id": 18,
+    "source": "Do you accept credit cards?",
+    "source_lang": "en",
+    "target_lang": "pt",
+    "category": "payment",
+    "reference": "Voces aceitam cartoes de credito?"
+  },
+  {
+    "id": 19,
+    "source": "The air conditioning is not working in my room.",
+    "source_lang": "en",
+    "target_lang": "es",
+    "category": "hotel_complaint",
+    "reference": "El aire acondicionado no funciona en mi habitacion."
+  },
+  {
+    "id": 20,
+    "source": "I would like to buy a ticket to Kyoto, round trip.",
+    "source_lang": "en",
+    "target_lang": "ja",
+    "category": "transportation",
+    "reference": "京都への往復切符を買いたいです。"
+  }
+]

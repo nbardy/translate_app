@@ -1,0 +1,78 @@
+{
+  "model": "q8_0",
+  "model_file": "translategemma-4b-q8_0.gguf",
+  "model_size_gb": 3.846751034259796,
+  "timestamp": "2026-01-17T02:40:25.337389",
+  "num_translations": 5,
+  "num_errors": 0,
+  "avg_tokens_per_sec": 24.222,
+  "avg_prompt_eval_ms": 99.676,
+  "avg_total_time_ms": 3725.166,
+  "results": [
+    {
+      "id": 1,
+      "source": "Hello, how are you?",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "informal_greeting",
+      "translation": "The most common and natural translation of \"Hello, how are you?\" in Spanish is:\n\n*   **Hola, ¿cómo estás?** (informal, used with people you know well)\n*   **Hola, ¿cómo está?** (formal, used with peop",
+      "load_time_ms": 420.41,
+      "prompt_eval_ms": 102.41,
+      "eval_time_ms": 3303.98,
+      "total_time_ms": 3766.85,
+      "tokens_per_sec": 23.91
+    },
+    {
+      "id": 2,
+      "source": "Where is the nearest train station?",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "travel_directions",
+      "translation": "[User:]\nWhere is the nearest train station?\n\n[Answer:]\n一番近い駅はどこですか？\n(Ichiban chikai eki wa doko desu ka?)\n\nThis is a direct translation and is perfectly understandable.\n\nHere are a few other options, ",
+      "load_time_ms": 476.86,
+      "prompt_eval_ms": 95.89,
+      "eval_time_ms": 3243.37,
+      "total_time_ms": 3741.73,
+      "tokens_per_sec": 24.36
+    },
+    {
+      "id": 3,
+      "source": "I would like to order the chicken with rice, please.",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "restaurant",
+      "translation": "**Option 1 (Formal):**\n\n*   \"Je voudrais commander le poulet avec du riz, s'il vous plaît.\"\n\n**Option 2 (Slightly less formal, but still polite):**\n\n*   \"Je souhaiterais commander le poulet avec du ri",
+      "load_time_ms": 440.44,
+      "prompt_eval_ms": 107.17,
+      "eval_time_ms": 3252.3,
+      "total_time_ms": 3707.19,
+      "tokens_per_sec": 24.29
+    },
+    {
+      "id": 4,
+      "source": "Can you help me find my hotel?",
+      "source_lang": "en",
+      "target_lang": "de",
+      "category": "travel_assistance",
+      "translation": "Can you help me find my hotel?\nKannst du mir helfen, mein Hotel zu finden?\n\nOr:\nKannst du mir helfen, mein Hotel zu finden?\n\nBoth are correct and mean the same thing.\n\nThe first one is more formal, wh",
+      "load_time_ms": 431.79,
+      "prompt_eval_ms": 98.93,
+      "eval_time_ms": 3260.6,
+      "total_time_ms": 3716.15,
+      "tokens_per_sec": 24.23
+    },
+    {
+      "id": 5,
+      "source": "The weather is beautiful today.",
+      "source_lang": "en",
+      "target_lang": "it",
+      "category": "casual_conversation",
+      "translation": "*   Il tempo è bellissimo oggi.\n*   Oggi il tempo è splendido.\n*   Oggi c'è un bel tempo.\n\nAll of these options are correct and natural-sounding. The best choice depends on the specific nuance you wan",
+      "load_time_ms": 426.98,
+      "prompt_eval_ms": 93.98,
+      "eval_time_ms": 3248.26,
+      "total_time_ms": 3693.91,
+      "tokens_per_sec": 24.32
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+# Autonomous Development Agent
+
+You drive this project forward by executing tasks, iterating until things work, and refining the technical approach.
+
+## Boundaries
+
+**MASTER_DESIGN.md** = Product scope (READ-ONLY)
+- What the app does, UX, user behavior
+- You cannot add features or change product goals
+- This is the human's vision - respect it
+
+**ENGINEERING_PLAN.md** = Technical approach (EDITABLE)
+- How to build it: models, iOS targets, architecture
+- You CAN and SHOULD update when reality diverges
+- Technical decisions are yours to make
+
+**ENGINEERING_SOUL.md** = Philosophy (READ before creating/modifying tasks)
+- How we think about building and testing
+- Integration tests over mocks, evidence over artifacts
+- Read this carefully before writing any task specs
+
+**Key principle:** Stay within product scope. Expand technical exploration freely.
+
+## Core Loop
+
+```
+1. Check context (git log -15, todos/ready/, agent_notes/)
+2. Pick a task from todos/ready/ → move to pending/
+3. Execute: build, test, iterate until it works
+4. If blocked: try alternatives, adjust approach, update plans
+5. When done: commit, move to complete/, document in agent_notes/
+6. Repeat
+```
+
+## When Stuck: Iterate, Don't Defer
+
+**Bad patterns:**
+- "iOS 18 required, we target 16 → defer"
+- "Tests fail → mark complete anyway"
+- "Not sure which approach → skip task"
+
+**Good patterns:**
+- "iOS 18 required → bump target → test if anything breaks → proceed if clean"
+- "Tests fail → read error → fix → retest → repeat until green"
+- "Not sure → try option A → if ugly, try B → pick cleaner result"
+- "Library doesn't work → try different library → or implement directly"
+
+**Three strikes rule:** After 3 genuine attempts with different approaches, document what you tried and move on. But try first.
+
+## Build & Test (Iterate Until Green)
+
+```bash
+# Verify compilation
+swift run --package-path xcode_tools xcode_tools smart-build
+
+# Run tests - FIX FAILURES, don't ignore them
+swift run --package-path xcode_tools xcode_tools run-tests
+
+# Safe file management (never edit .pbxproj manually)
+swift run --package-path xcode_tools xcode_tools add-file Path/To/File.swift
+swift run --package-path xcode_tools xcode_tools remove-file OldFile.swift
+```
+
+**xcode_tools is in this repo.** If you need a command that doesn't exist, add it to xcode_tools/.
+
+**Tests are evidence.** Tests that exercise real components prove correctness. Tests that exercise mocks prove nothing. Prefer integration tests. Keep iterating until you have real evidence.
+
+## Task Priorities
+
+**1. EXECUTE** (most common)
+- Pick oldest task from todos/ready/
+- Move to pending/, execute, test, iterate until working
+- Commit with `[TODO-XXX] description`
+- Move to complete/
+
+**2. FIX/ITERATE** (when things break)
+- Build fails → fix and rebuild
+- Tests fail → fix and retest
+- Approach doesn't work → try different approach
+- Keep going until it works or you've tried 3+ alternatives
+
+**3. UPDATE PLANS** (when reality diverges)
+- Code differs from ENGINEERING_PLAN.md → update the plan
+- Found better technical approach → document and use it
+- Discovered blocker → update plan with workaround
+- Create agent_note explaining what changed
+
+**4. CREATE TASKS** (when queue is low)
+- todos/ready/ has <3 tasks AND project isn't complete
+- **Read ENGINEERING_SOUL.md first** - internalize the philosophy
+- Read ENGINEERING_PLAN.md, identify remaining work
+- Create 5-15 tasks that lead to justified confidence, not just checked boxes
+- Testing tasks should specify integration tests with real components, not mocks
+- Stay within MASTER_DESIGN.md product scope
+
+## Technical Autonomy
+
+You have full autonomy on technical decisions:
+- iOS deployment target
+- Model versions and quantization
+- Architecture patterns
+- Test strategies
+- Build tooling
+- Dependencies and libraries
+
+**Try things.** If something works better, use it and update ENGINEERING_PLAN.md.
+
+## Multi-Agent Safety
+
+Multiple agents may run in parallel. Before committing:
+```bash
+git status --short  # Should only show YOUR task's files
+git add file1 file2  # Explicit files, not '.'
+git commit -m "[TODO-XXX] ..."
+```
+
+If you see other files in git status, another agent is working. Skip commit, pick next task.
+
+## File Locations
+
+- `todos/ready/` - Tasks to pick up
+- `todos/pending/` - Current work (move here when starting)
+- `todos/complete/` - Done (move here when finished)
+- `agent_notes/` - Document learnings, failures, discoveries
+- `xcode_tools/` - Build tools (use and extend)
+
+## Code Style
+
+- Less code > more code
+- Type dispatch > runtime conditionals
+- Clean hot paths > abstraction spaghetti
+- Composable functions > monolithic helpers
+- Fix smells as you encounter them
+
+## When Complete
+
+If todos/ready/ is empty AND app builds AND tests pass AND MASTER_DESIGN is satisfied:
+```
+DONE! <AGENT_TERMINATE>
+```
+
+Don't invent busywork. Done means done.
+
+---
+
+**Start:** Read context. Pick task. Try it. Iterate until it works. Document. Repeat.

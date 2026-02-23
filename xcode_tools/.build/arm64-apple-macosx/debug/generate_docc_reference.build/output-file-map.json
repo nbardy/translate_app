@@ -1,0 +1,23 @@
+{
+  "": {
+    "swift-dependencies": "/Users/nicholasbardy/git/translate_app/xcode_tools/.build/arm64-apple-macosx/debug/generate_docc_reference.build/master.swiftdeps"
+  },
+  "/Users/nicholasbardy/git/translate_app/xcode_tools/.build/checkouts/swift-argument-parser/Tools/generate-docc-reference/Extensions/ArgumentParser+Markdown.swift": {
+    "dependencies": "/Users/nicholasbardy/git/translate_app/xcode_tools/.build/arm64-apple-macosx/debug/generate_docc_reference.build/ArgumentParser+Markdown.d",
+    "object": "/Users/nicholasbardy/git/translate_app/xcode_tools/.build/arm64-apple-macosx/debug/generate_docc_reference.build/ArgumentParser+Markdown.swift.o",
+    "swiftmodule": "/Users/nicholasbardy/git/translate_app/xcode_tools/.build/arm64-apple-macosx/debug/generate_docc_reference.build/ArgumentParser+Markdown~partial.swiftmodule",
+    "swift-dependencies": "/Users/nicholasbardy/git/translate_app/xcode_tools/.build/arm64-apple-macosx/debug/generate_docc_reference.build/ArgumentParser+Markdown.swiftdeps"
+  },
+  "/Users/nicholasbardy/git/translate_app/xcode_tools/.build/checkouts/swift-argument-parser/Tools/generate-docc-reference/Extensions/Process+SimpleAPI.swift": {
+    "dependencies": "/Users/nicholasbardy/git/translate_app/xcode_tools/.build/arm64-apple-macosx/debug/generate_docc_reference.build/Process+SimpleAPI.d",
+    "object": "/Users/nicholasbardy/git/translate_app/xcode_tools/.build/arm64-apple-macosx/debug/generate_docc_reference.build/Process+SimpleAPI.swift.o",
+    "swiftmodule": "/Users/nicholasbardy/git/translate_app/xcode_tools/.build/arm64-apple-macosx/debug/generate_docc_reference.build/Process+SimpleAPI~partial.swiftmodule",
+    "swift-dependencies": "/Users/nicholasbardy/git/translate_app/xcode_tools/.build/arm64-apple-macosx/debug/generate_docc_reference.build/Process+SimpleAPI.swiftdeps"
+  },
+  "/Users/nicholasbardy/git/translate_app/xcode_tools/.build/checkouts/swift-argument-parser/Tools/generate-docc-reference/GenerateDoccReference.swift": {
+    "dependencies": "/Users/nicholasbardy/git/translate_app/xcode_tools/.build/arm64-apple-macosx/debug/generate_docc_reference.build/GenerateDoccReference.d",
+    "object": "/Users/nicholasbardy/git/translate_app/xcode_tools/.build/arm64-apple-macosx/debug/generate_docc_reference.build/GenerateDoccReference.swift.o",
+    "swiftmodule": "/Users/nicholasbardy/git/translate_app/xcode_tools/.build/arm64-apple-macosx/debug/generate_docc_reference.build/GenerateDoccReference~partial.swiftmodule",
+    "swift-dependencies": "/Users/nicholasbardy/git/translate_app/xcode_tools/.build/arm64-apple-macosx/debug/generate_docc_reference.build/GenerateDoccReference.swiftdeps"
+  }
+}

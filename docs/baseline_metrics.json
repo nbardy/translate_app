@@ -1,0 +1,147 @@
+{
+  "summary": {
+    "date": "2026-01-17",
+    "model": "TranslateGemma-4B",
+    "format": "GGUF (via llama.cpp)",
+    "hardware": "Apple M4 (16GB unified memory)",
+    "llama_cpp_version": "b1-388ce82"
+  },
+
+  "models": {
+    "f16": {
+      "file": "translategemma-4b-f16.gguf",
+      "size_gb": 7.23,
+      "avg_tokens_per_sec": 10.39,
+      "avg_first_token_ms": 130.2,
+      "avg_total_time_ms": 10215,
+      "quality_rating": "reference",
+      "status": "SUCCESS",
+      "notes": "Reference quality. Slower due to larger memory footprint."
+    },
+    "q8_0": {
+      "file": "translategemma-4b-q8_0.gguf",
+      "size_gb": 3.85,
+      "avg_tokens_per_sec": 24.22,
+      "avg_first_token_ms": 99.7,
+      "avg_total_time_ms": 3725,
+      "quality_rating": "excellent",
+      "status": "SUCCESS",
+      "notes": "Near-F16 quality with 2.3x speed improvement. Best balance."
+    },
+    "q4_k_m": {
+      "file": "translategemma-4b-q4_k_m.gguf",
+      "size_gb": 2.32,
+      "avg_tokens_per_sec": 34.35,
+      "avg_first_token_ms": 113.0,
+      "avg_total_time_ms": 3092,
+      "quality_rating": "good",
+      "status": "SUCCESS",
+      "notes": "Faster but some quality degradation on Japanese translations."
+    },
+    "q4_0": {
+      "file": "translategemma-4b-q4_0.gguf",
+      "size_gb": 2.20,
+      "avg_tokens_per_sec": 36.07,
+      "avg_first_token_ms": 115.0,
+      "avg_total_time_ms": 2825,
+      "quality_rating": "acceptable",
+      "status": "SUCCESS",
+      "notes": "Fastest but noticeable quality drop. Some repetition issues observed."
+    }
+  },
+
+  "translation_quality": {
+    "en_to_es": {
+      "input": "Hello, how are you?",
+      "f16_output": "Hola, ¿cómo estás? / Hola, ¿cómo está?",
+      "q8_0_output": "Hola, ¿cómo estás? / Hola, ¿cómo está?",
+      "quality": "EXCELLENT",
+      "notes": "All variants provide formal and informal options"
+    },
+    "en_to_ja": {
+      "input": "Where is the nearest train station?",
+      "f16_output": "一番近い駅はどこですか？ (Ichiban chikai eki wa doko desu ka?)",
+      "q8_0_output": "一番近い駅はどこですか？ (Ichiban chikai eki wa doko desu ka?)",
+      "q4_k_m_output": "[degraded - produces meta-description instead of translation]",
+      "quality": "F16/Q8_0: EXCELLENT, Q4: DEGRADED",
+      "notes": "Q4_K_M shows quality regression on Japanese"
+    },
+    "en_to_fr": {
+      "input": "I would like to order the chicken with rice, please.",
+      "output": "Je voudrais commander le poulet avec du riz, s'il vous plaît.",
+      "quality": "EXCELLENT",
+      "notes": "Consistent across all variants"
+    },
+    "en_to_de": {
+      "input": "Can you help me find my hotel?",
+      "output": "Kannst du mir helfen, mein Hotel zu finden?",
+      "quality": "GOOD",
+      "notes": "Natural informal German across all variants"
+    },
+    "en_to_it": {
+      "input": "The weather is beautiful today.",
+      "output": "Il tempo è bellissimo oggi.",
+      "quality": "EXCELLENT",
+      "notes": "Consistent across all variants"
+    }
+  },
+
+  "go_nogo_criteria": {
+    "latency_first_token_target_ms": 500,
+    "tokens_per_sec_target": 5,
+    "model_size_target_gb_iphone15pro": 4.0,
+    "model_size_target_gb_iphone14": 3.0,
+    "quality_drop_max_percent": 10
+  },
+
+  "go_nogo_assessment": {
+    "verdict": "GO",
+    "primary_recommendation": "q8_0",
+    "alternative_for_smaller_devices": "q4_k_m",
+    "rationale": [
+      "All variants exceed latency targets (first token <130ms vs <500ms target)",
+      "All variants exceed speed targets (>10 tok/s vs >5 tok/s target)",
+      "Q8_0 (3.85GB) fits iPhone 15 Pro with excellent quality",
+      "Q4_K_M (2.32GB) fits iPhone 14 with acceptable quality tradeoff",
+      "Q4_0 shows concerning repetition issues - not recommended as primary"
+    ]
+  },
+
+  "shipping_recommendation": {
+    "iphone_15_pro_8gb": {
+      "model": "q8_0",
+      "size": "3.85 GB",
+      "quality": "Excellent",
+      "speed": "24 tok/s"
+    },
+    "iphone_14_6gb": {
+      "model": "q4_k_m",
+      "size": "2.32 GB",
+      "quality": "Good (minor degradation on CJK)",
+      "speed": "34 tok/s"
+    },
+    "iphone_13_4gb": {
+      "model": "q4_0",
+      "size": "2.20 GB",
+      "quality": "Acceptable (use with caution)",
+      "speed": "36 tok/s"
+    }
+  },
+
+  "comparison_table": {
+    "headers": ["Model", "Size", "tok/s", "First Token", "Quality", "iOS Target"],
+    "rows": [
+      ["F16", "7.23 GB", "10.39", "130 ms", "Reference", "Development only"],
+      ["Q8_0", "3.85 GB", "24.22", "100 ms", "Excellent", "iPhone 15 Pro (8GB)"],
+      ["Q4_K_M", "2.32 GB", "34.35", "113 ms", "Good", "iPhone 14 (6GB)"],
+      ["Q4_0", "2.20 GB", "36.07", "115 ms", "Acceptable", "iPhone 13 (4GB, caution)"]
+    ]
+  },
+
+  "next_steps": [
+    "Build iOS xcframework for device testing",
+    "Test on actual iPhone devices (13/14/15 Pro)",
+    "Measure thermal performance under sustained use",
+    "Create Swift wrapper for llama.cpp"
+  ]
+}

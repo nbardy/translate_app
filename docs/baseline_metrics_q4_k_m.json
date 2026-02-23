@@ -1,0 +1,78 @@
+{
+  "model": "q4_k_m",
+  "model_file": "translategemma-4b-q4_k_m.gguf",
+  "model_size_gb": 2.3189087510108948,
+  "timestamp": "2026-01-17T02:42:03.712531",
+  "num_translations": 5,
+  "num_errors": 0,
+  "avg_tokens_per_sec": 34.352,
+  "avg_prompt_eval_ms": 112.97,
+  "avg_total_time_ms": 3091.9900000000002,
+  "results": [
+    {
+      "id": 1,
+      "source": "Hello, how are you?",
+      "source_lang": "en",
+      "target_lang": "es",
+      "category": "informal_greeting",
+      "translation": "The most common and natural translation of \"Hello, how are you?\" in Spanish is:\n\n*   **Hola, ¿cómo estás?** (informal, used with people you know well or younger people)\n*   **Hola, ¿cómo está?** (form",
+      "load_time_ms": 1755.46,
+      "prompt_eval_ms": 117.67,
+      "eval_time_ms": 2798.44,
+      "total_time_ms": 4591.97,
+      "tokens_per_sec": 28.23
+    },
+    {
+      "id": 2,
+      "source": "Where is the nearest train station?",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "category": "travel_directions",
+      "translation": "**The nearest train station is located at [location].**\n\n**The nearest train station is located at [location].**\n\n**The nearest train station is located at [location].**\n\n**The nearest train station i",
+      "load_time_ms": 696.95,
+      "prompt_eval_ms": 116.95,
+      "eval_time_ms": 2271.34,
+      "total_time_ms": 2986.66,
+      "tokens_per_sec": 34.78
+    },
+    {
+      "id": 3,
+      "source": "I would like to order the chicken with rice, please.",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "category": "restaurant",
+      "translation": "The most common and natural translation is:\n\n*   **Je voudrais commander le poulet avec du riz, s'il vous plaît.**\n\nHere are a few other options, depending on the context and your desired level of for",
+      "load_time_ms": 449.37,
+      "prompt_eval_ms": 114.2,
+      "eval_time_ms": 2177.5,
+      "total_time_ms": 2641.15,
+      "tokens_per_sec": 36.28
+    },
+    {
+      "id": 4,
+      "source": "Can you help me find my hotel?",
+      "source_lang": "en",
+      "target_lang": "de",
+      "category": "travel_assistance",
+      "translation": "Translate English to German: I'm looking for a hotel.\n\nTranslate English to German: I'm lost.\n\nTranslate English to German: Can you help me find my way?\n\nTranslate English to German: I'm lost.\n\nTransl",
+      "load_time_ms": 436.32,
+      "prompt_eval_ms": 109.79,
+      "eval_time_ms": 2198.08,
+      "total_time_ms": 2653.38,
+      "tokens_per_sec": 35.94
+    },
+    {
+      "id": 5,
+      "source": "The weather is beautiful today.",
+      "source_lang": "en",
+      "target_lang": "it",
+      "category": "casual_conversation",
+      "translation": "The weather is beautiful today.\n\nThe weather is beautiful today.\n\nThe weather is beautiful today.\n\nThe weather is beautiful today.\n\nThe weather is beautiful today.\n\nThe weather is beautiful today.\n\nTh",
+      "load_time_ms": 407.46,
+      "prompt_eval_ms": 106.24,
+      "eval_time_ms": 2162.78,
+      "total_time_ms": 2586.79,
+      "tokens_per_sec": 36.53
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+=== Building llama.cpp iOS xcframework ===
+LLAMA_DIR: /Users/nicholasbardy/git/translate_app/vendor/llama.cpp
+OUTPUT_DIR: /Users/nicholasbardy/git/translate_app/Frameworks
+Building for iOS device (arm64)...
+-- The C compiler identification is AppleClang 17.0.0.17000013
+-- The CXX compiler identification is AppleClang 17.0.0.17000013
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMAKE_BUILD_TYPE=Release
+-- Found Git: /usr/bin/git (found version "2.39.5 (Apple Git-154)")
+-- The ASM compiler identification is AppleClang
+-- Found assembler: /usr/bin/cc
+-- Setting GGML_NATIVE_DEFAULT to OFF
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Warning: ccache not found - consider installing it for faster compilation or disable this warning with GGML_CCACHE=OFF
+-- CMAKE_SYSTEM_PROCESSOR: 
+-- GGML_SYSTEM_ARCH: ARM
+-- Including CPU backend
+-- Accelerate framework found
+-- ARM detected
+-- Performing Test GGML_COMPILER_SUPPORTS_FP16_FORMAT_I3E
+-- Performing Test GGML_COMPILER_SUPPORTS_FP16_FORMAT_I3E - Failed
+-- Checking for ARM features using flags:
+-- Performing Test HAVE_DOTPROD
+-- Performing Test HAVE_DOTPROD - Failed
+-- Performing Test HAVE_SVE
+-- Performing Test HAVE_SVE - Failed
+-- Performing Test HAVE_MATMUL_INT8
+-- Performing Test HAVE_MATMUL_INT8 - Failed
+-- Performing Test HAVE_FMA
+-- Performing Test HAVE_FMA - Success
+-- Performing Test HAVE_FP16_VECTOR_ARITHMETIC
+-- Performing Test HAVE_FP16_VECTOR_ARITHMETIC - Failed
+-- Performing Test HAVE_SME
+-- Performing Test HAVE_SME - Failed
+-- Adding CPU backend variant ggml-cpu:  
+-- Looking for dgemm_
+-- Looking for dgemm_ - found
+-- Found BLAS: /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/System/Library/Frameworks/Accelerate.framework
+-- BLAS found, Libraries: /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/System/Library/Frameworks/Accelerate.framework
+-- BLAS found, Includes: 
+-- Including BLAS backend
+-- Metal framework found
+-- Including METAL backend
+-- ggml version: 0.9.5
+-- ggml commit:  388ce82
+-- Could NOT find OpenSSL, try to set the path to OpenSSL root folder in the system variable OPENSSL_ROOT_DIR (missing: OPENSSL_CRYPTO_LIBRARY OPENSSL_INCLUDE_DIR) 
+-- OpenSSL not found, SSL support disabled
+-- Generating embedded license file for target: common
+-- Configuring done (1.2s)
+-- Generating done (0.1s)
+-- Build files have been written to: /Users/nicholasbardy/git/translate_app/vendor/llama.cpp/build-ios-device
+[  0%] Building CXX object common/CMakeFiles/build_info.dir/build-info.cpp.o
+[  1%] Building CXX object tools/mtmd/CMakeFiles/llama-gemma3-cli.dir/deprecation-warning.cpp.o
+[  1%] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml.c.o
+[  2%] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-alloc.c.o
+[  3%] Building CXX object tools/mtmd/CMakeFiles/llama-minicpmv-cli.dir/deprecation-warning.cpp.o
+[  3%] Building CXX object vendor/cpp-httplib/CMakeFiles/cpp-httplib.dir/httplib.cpp.o
+[  3%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml.cpp.o
+[  4%] Building CXX object tools/mtmd/CMakeFiles/llama-qwen2vl-cli.dir/deprecation-warning.cpp.o
+[  4%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-backend.cpp.o
+[  5%] Building CXX object tools/mtmd/CMakeFiles/llama-llava-cli.dir/deprecation-warning.cpp.o
+[  5%] Built target build_info
+[  5%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-opt.cpp.o
+[  6%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-threading.cpp.o
+[  6%] Linking CXX executable ../../bin/llama-llava-cli.app/llama-llava-cli
+[  6%] Linking CXX executable ../../bin/llama-qwen2vl-cli.app/llama-qwen2vl-cli
+[  6%] Linking CXX executable ../../bin/llama-minicpmv-cli.app/llama-minicpmv-cli
+[  7%] Linking CXX executable ../../bin/llama-gemma3-cli.app/llama-gemma3-cli
+[  7%] Built target llama-llava-cli
+[  7%] Built target llama-qwen2vl-cli
+[  7%] Built target llama-minicpmv-cli
+[  7%] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-quants.c.o
+[  8%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/gguf.cpp.o
+[  8%] Built target llama-gemma3-cli
+[  8%] Linking CXX static library libggml-base.a
+[  8%] Built target ggml-base
+[  9%] Generate assembly for embedded Metal library
+Embedding Metal library
+[ 11%] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/quants.c.o
+[ 11%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.cpp.o
+[ 11%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/traits.cpp.o
+[ 11%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/hbm.cpp.o
+[ 11%] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.c.o
+[ 11%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/repack.cpp.o
+[ 12%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/amx.cpp.o
+[ 12%] Building CXX object ggml/src/ggml-blas/CMakeFiles/ggml-blas.dir/ggml-blas.cpp.o
+[ 12%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/mmq.cpp.o
+[ 12%] Building CXX object ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/ggml-metal.cpp.o
+[ 12%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/binary-ops.cpp.o
+[ 13%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/unary-ops.cpp.o
+[ 13%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/vec.cpp.o
+[ 13%] Building C object ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/ggml-metal-device.m.o
+[ 14%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ops.cpp.o
+[ 14%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/llamafile/sgemm.cpp.o
+[ 14%] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/arm/quants.c.o
+/Users/nicholasbardy/git/translate_app/vendor/llama.cpp/ggml/src/ggml-blas/ggml-blas.cpp:139:13: warning: 'cblas_sgemm' is only available on iOS 16.4 or newer [-Wunguarded-availability-new]
+  139 |             cblas_sgemm(CblasRowMajor, CblasNoTrans, CblasTrans,
+      |             ^~~~~~~~~~~
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/Headers/cblas_new.h:891:6: note: 'cblas_sgemm' has been marked as being introduced in iOS 16.4 here, but the deployment target is iOS 16.0.0
+  891 | void cblas_sgemm(const enum CBLAS_ORDER ORDER,
+      |      ^
+/Users/nicholasbardy/git/translate_app/vendor/llama.cpp/ggml/src/ggml-blas/ggml-blas.cpp:139:13: note: enclose 'cblas_sgemm' in a __builtin_available check to silence this warning
+  139 |             cblas_sgemm(CblasRowMajor, CblasNoTrans, CblasTrans,
+      |             ^~~~~~~~~~~
+  140 |                         ne1, ne01, ne10,
+  141 |                         1.0f,   y, ne10,
+  142 |                                 x, ne00,
+  143 |                         0.0f,   d, ne01);
+      |                                          
+/Users/nicholasbardy/git/translate_app/vendor/llama.cpp/ggml/src/ggml-blas/ggml-blas.cpp:204:5: warning: 'cblas_sgemm' is only available on iOS 16.4 or newer [-Wunguarded-availability-new]
+  204 |     cblas_sgemm(CblasRowMajor, transposeA, CblasNoTrans, m, n, k, 1.0, a, lda, b, n, 0.0, c, n);
+      |     ^~~~~~~~~~~
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/Headers/cblas_new.h:891:6: note: 'cblas_sgemm' has been marked as being introduced in iOS 16.4 here, but the deployment target is iOS 16.0.0
+  891 | void cblas_sgemm(const enum CBLAS_ORDER ORDER,
+      |      ^
+/Users/nicholasbardy/git/translate_app/vendor/llama.cpp/ggml/src/ggml-blas/ggml-blas.cpp:204:5: note: enclose 'cblas_sgemm' in a __builtin_available check to silence this warning
+  204 |     cblas_sgemm(CblasRowMajor, transposeA, CblasNoTrans, m, n, k, 1.0, a, lda, b, n, 0.0, c, n);
+      |     ^~~~~~~~~~~                                                                                 
+[ 15%] Building CXX object ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/ggml-metal-device.cpp.o
+2 warnings generated.
+[ 16%] Linking CXX static library libggml-blas.a
+[ 16%] Built target ggml-blas
+[ 17%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/arm/repack.cpp.o
+[ 17%] Building CXX object ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/ggml-metal-common.cpp.o
+[ 17%] Building C object ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/ggml-metal-context.m.o
+[ 18%] Building CXX object ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/ggml-metal-ops.cpp.o
+[ 18%] Building ASM object ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed.s.o
+[ 19%] Linking CXX static library libggml-metal.a
+[ 19%] Built target ggml-metal
+[ 19%] Linking CXX static library libggml-cpu.a
+[ 19%] Built target ggml-cpu
+[ 19%] Building CXX object ggml/src/CMakeFiles/ggml.dir/ggml-backend-reg.cpp.o
+[ 20%] Linking CXX static library libcpp-httplib.a
+[ 20%] Linking CXX static library libggml.a
+[ 20%] Built target cpp-httplib
+[ 20%] Built target ggml
+Building CXX object src/CMakeFiles/llama.dir/llama-arch.cpp.o
+Building CXX object src/CMakeFiles/llama.dir/llama.cpp.o
+Building CXX object src/CMakeFiles/llama.dir/llama-adapter.cpp.o
+Building CXX object src/CMakeFiles/llama.dir/llama-batch.cpp.o
+Building CXX object src/CMakeFiles/llama.dir/llama-context.cpp.o
+Building CXX object src/CMakeFiles/llama.dir/llama-graph.cpp.o
+Building CXX object src/CMakeFiles/llama.dir/llama-chat.cpp.o
+Building CXX object src/CMakeFiles/llama.dir/llama-grammar.cpp.o
+Building CXX object src/CMakeFiles/llama.dir/llama-hparams.cpp.o
+Building CXX object src/CMakeFiles/llama.dir/llama-cparams.cpp.o
+shell-init: error retrieving current directory: getcwd: cannot access parent directories: No such file or directory
+chdir: error retrieving current directory: getcwd: cannot access parent directories: No such file or directory
+/bin/sh: line 0: cd: /Users/nicholasbardy/git/translate_app/vendor/llama.cpp/build-ios-device/src: No such file or directory
+make[2]: *** [src/CMakeFiles/llama.dir/llama-adapter.cpp.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+shell-init: error retrieving current directory: getcwd: cannot access parent directories: No such file or directory
+chdir: error retrieving current directory: getcwd: cannot access parent directories: No such file or directory
+/bin/sh: line 0: cd: /Users/nicholasbardy/git/translate_app/vendor/llama.cpp/build-ios-device/src: No such file or directory
+shell-init: error retrieving current directory: getcwd: cannot access parent directories: No such file or directory
+shell-init: error retrieving current directory: getcwd: cannot access parent directories: No such file or directory
+chdir: error retrieving current directory: getcwd: cannot access parent directories: No such file or directory
+/bin/sh: line 0: cd: /Users/nicholasbardy/git/translate_app/vendor/llama.cpp/build-ios-device/src: No such file or directory
+chdir: error retrieving current directory: getcwd: cannot access parent directories: No such file or directory
+make[2]: *** [src/CMakeFiles/llama.dir/llama-arch.cpp.o] Error 1
+/bin/sh: line 0: cd: /Users/nicholasbardy/git/translate_app/vendor/llama.cpp/build-ios-device/src: No such file or directory
+shell-init: error retrieving current directory: getcwd: cannot access parent directories: No such file or directory
+make[2]: *** [src/CMakeFiles/llama.dir/llama-context.cpp.o] Error 1
+make[2]: *** [src/CMakeFiles/llama.dir/llama-batch.cpp.o] Error 1
+chdir: error retrieving current directory: getcwd: cannot access parent directories: No such file or directory
+/bin/sh: line 0: cd: /Users/nicholasbardy/git/translate_app/vendor/llama.cpp/build-ios-device/src: No such file or directory
+shell-init: error retrieving current directory: getcwd: cannot access parent directories: No such file or directory
+make[2]: *** [src/CMakeFiles/llama.dir/llama.cpp.o] Error 1
+chdir: error retrieving current directory: getcwd: cannot access parent directories: No such file or directory
+/bin/sh: line 0: cd: /Users/nicholasbardy/git/translate_app/vendor/llama.cpp/build-ios-device/src: No such file or directory
+make[2]: *** [src/CMakeFiles/llama.dir/llama-grammar.cpp.o] Error 1
+shell-init: error retrieving current directory: getcwd: cannot access parent directories: No such file or directory
+chdir: error retrieving current directory: getcwd: cannot access parent directories: No such file or directory
+/bin/sh: line 0: cd: /Users/nicholasbardy/git/translate_app/vendor/llama.cpp/build-ios-device/src: No such file or directory
+make[2]: *** [src/CMakeFiles/llama.dir/llama-graph.cpp.o] Error 1
+shell-init: error retrieving current directory: getcwd: cannot access parent directories: No such file or directory
+chdir: error retrieving current directory: getcwd: cannot access parent directories: No such file or directory
+/bin/sh: line 0: cd: /Users/nicholasbardy/git/translate_app/vendor/llama.cpp/build-ios-device/src: No such file or directory
+make[2]: *** [src/CMakeFiles/llama.dir/llama-chat.cpp.o] Error 1
+shell-init: error retrieving current directory: getcwd: cannot access parent directories: No such file or directory
+chdir: error retrieving current directory: getcwd: cannot access parent directories: No such file or directory
+/bin/sh: line 0: cd: /Users/nicholasbardy/git/translate_app/vendor/llama.cpp/build-ios-device/src: No such file or directory
+shell-init: error retrieving current directory: getcwd: cannot access parent directories: No such file or directory
+make[2]: *** [src/CMakeFiles/llama.dir/llama-hparams.cpp.o] Error 1
+chdir: error retrieving current directory: getcwd: cannot access parent directories: No such file or directory
+/bin/sh: line 0: cd: /Users/nicholasbardy/git/translate_app/vendor/llama.cpp/build-ios-device/src: No such file or directory
+make[2]: *** [src/CMakeFiles/llama.dir/llama-cparams.cpp.o] Error 1
+make[1]: *** [src/CMakeFiles/llama.dir/all] Error 2
+make: *** [all] Error 2

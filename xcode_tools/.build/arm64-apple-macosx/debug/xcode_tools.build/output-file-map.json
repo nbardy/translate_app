@@ -1,0 +1,11 @@
+{
+  "": {
+    "swift-dependencies": "/Users/nicholasbardy/git/translate_app/xcode_tools/.build/arm64-apple-macosx/debug/xcode_tools.build/master.swiftdeps"
+  },
+  "/Users/nicholasbardy/git/translate_app/xcode_tools/Sources/main.swift": {
+    "dependencies": "/Users/nicholasbardy/git/translate_app/xcode_tools/.build/arm64-apple-macosx/debug/xcode_tools.build/main.d",
+    "object": "/Users/nicholasbardy/git/translate_app/xcode_tools/.build/arm64-apple-macosx/debug/xcode_tools.build/main.swift.o",
+    "swiftmodule": "/Users/nicholasbardy/git/translate_app/xcode_tools/.build/arm64-apple-macosx/debug/xcode_tools.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/nicholasbardy/git/translate_app/xcode_tools/.build/arm64-apple-macosx/debug/xcode_tools.build/main.swiftdeps"
+  }
+}

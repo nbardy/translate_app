@@ -1,0 +1,62 @@
+{
+  "buildCommand" : {
+    "command" : "build",
+    "skipDependencies" : false,
+    "style" : "buildOnly"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "a0e6bbd84984a6ac3785852415f5b3388a1a4ac26de3e4f9855e05756a1e4f92"
+    }
+  ],
+  "containerPath" : "/Users/nicholasbardy/git/translate_app/TranslationApp/TranslationApp.xcodeproj",
+  "continueBuildingAfterErrors" : false,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "activeArchitecture" : "undefined_arch",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : true,
+      "platform" : "iphonesimulator",
+      "sdk" : "iphonesimulator18.5",
+      "sdkVariant" : "iphonesimulator",
+      "supportedArchitectures" : [
+        "i386",
+        "x86_64"
+      ],
+      "targetArchitecture" : "undefined_arch"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Products",
+      "derivedDataPath" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build",
+      "indexDataStoreFolderPath" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Index.noindex/PrecompiledHeaders",
+      "pchPath" : "/Users/nicholasbardy/git/translate_app/TranslationApp/build/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "commandLine" : {
+        "table" : {
+          "SDKROOT" : "iphonesimulator18.5"
+        }
+      },
+      "synthesized" : {
+        "table" : {
+          "ACTION" : "build",
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "YES"
+        }
+      }
+    }
+  },
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}

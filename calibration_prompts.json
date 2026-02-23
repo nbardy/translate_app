@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "source": "Hello, how are you?",
+    "source_lang": "en",
+    "target_lang": "es",
+    "category": "informal_greeting"
+  },
+  {
+    "id": 2,
+    "source": "Where is the nearest train station?",
+    "source_lang": "en",
+    "target_lang": "ja",
+    "category": "travel_directions"
+  },
+  {
+    "id": 3,
+    "source": "I would like to order the chicken with rice, please.",
+    "source_lang": "en",
+    "target_lang": "fr",
+    "category": "restaurant"
+  },
+  {
+    "id": 4,
+    "source": "Can you help me find my hotel?",
+    "source_lang": "en",
+    "target_lang": "de",
+    "category": "travel_assistance"
+  },
+  {
+    "id": 5,
+    "source": "The weather is beautiful today.",
+    "source_lang": "en",
+    "target_lang": "it",
+    "category": "casual_conversation"
+  },
+  {
+    "id": 6,
+    "source": "How much does this cost?",
+    "source_lang": "en",
+    "target_lang": "zh",
+    "category": "shopping"
+  },
+  {
+    "id": 7,
+    "source": "Excuse me, I don't understand. Could you speak more slowly?",
+    "source_lang": "en",
+    "target_lang": "pt",
+    "category": "clarification"
+  },
+  {
+    "id": 8,
+    "source": "I have a reservation under the name Smith.",
+    "source_lang": "en",
+    "target_lang": "es",
+    "category": "formal_hotel"
+  },
+  {
+    "id": 9,
+    "source": "Thank you very much for your help!",
+    "source_lang": "en",
+    "target_lang": "ja",
+    "category": "gratitude"
+  },
+  {
+    "id": 10,
+    "source": "Is there a pharmacy nearby?",
+    "source_lang": "en",
+    "target_lang": "fr",
+    "category": "health"
+  },
+  {
+    "id": 11,
+    "source": "My phone battery is dead. Can I charge it here?",
+    "source_lang": "en",
+    "target_lang": "de",
+    "category": "technical_request"
+  },
+  {
+    "id": 12,
+    "source": "I am allergic to peanuts.",
+    "source_lang": "en",
+    "target_lang": "it",
+    "category": "health_dietary"
+  },
+  {
+    "id": 13,
+    "source": "What time does the museum close?",
+    "source_lang": "en",
+    "target_lang": "es",
+    "category": "tourism"
+  },
+  {
+    "id": 14,
+    "source": "Could you recommend a good local restaurant?",
+    "source_lang": "en",
+    "target_lang": "ja",
+    "category": "recommendation"
+  },
+  {
+    "id": 15,
+    "source": "I lost my passport. Where is the embassy?",
+    "source_lang": "en",
+    "target_lang": "fr",
+    "category": "emergency"
+  },
+  {
+    "id": 16,
+    "source": "This is delicious! What is it called?",
+    "source_lang": "en",
+    "target_lang": "zh",
+    "category": "food_appreciation"
+  },
+  {
+    "id": 17,
+    "source": "I need to catch a flight at 3 PM.",
+    "source_lang": "en",
+    "target_lang": "de",
+    "category": "travel_urgency"
+  },
+  {
+    "id": 18,
+    "source": "Do you accept credit cards?",
+    "source_lang": "en",
+    "target_lang": "pt",
+    "category": "payment"
+  },
+  {
+    "id": 19,
+    "source": "The air conditioning is not working in my room.",
+    "source_lang": "en",
+    "target_lang": "es",
+    "category": "hotel_complaint"
+  },
+  {
+    "id": 20,
+    "source": "I would like to buy a ticket to Kyoto, round trip.",
+    "source_lang": "en",
+    "target_lang": "ja",
+    "category": "transportation"
+  }
+]

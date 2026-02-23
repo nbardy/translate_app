@@ -1,0 +1,4 @@
+module AEXML {
+    header "/Users/nicholasbardy/git/translate_app/xcode_tools/.build/arm64-apple-macosx/debug/AEXML.build/AEXML-Swift.h"
+    requires objc
+}

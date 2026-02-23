@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1024" height="1024" fill="#007AFF" rx="240"/>
+
+  <!-- Glow effect -->
+  <defs>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="20" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Speech bubble container -->
+  <g filter="url(#glow)">
+    <!-- Main circle (represents speech/voice) -->
+    <circle cx="512" cy="400" r="220" fill="#FFFFFF" opacity="0.95"/>
+
+    <!-- Inner glow circle -->
+    <circle cx="512" cy="400" r="200" fill="none" stroke="#007AFF" stroke-width="8" opacity="0.3"/>
+
+    <!-- Sound wave lines (representing voice/speech) -->
+    <g stroke="#007AFF" stroke-width="16" fill="none" stroke-linecap="round">
+      <path d="M 350 400 Q 380 350 410 400" opacity="0.8"/>
+      <path d="M 410 400 Q 440 330 470 400" opacity="0.9"/>
+      <path d="M 470 400 Q 500 320 530 400" opacity="1"/>
+      <path d="M 530 400 Q 560 330 590 400" opacity="0.9"/>
+      <path d="M 590 400 Q 620 350 650 400" opacity="0.8"/>
+    </g>
+
+    <!-- Globe/world element (representing translation) -->
+    <circle cx="512" cy="680" r="140" fill="none" stroke="#007AFF" stroke-width="20"/>
+
+    <!-- Globe lines -->
+    <g stroke="#007AFF" stroke-width="16" opacity="0.7">
+      <path d="M 512 540 Q 512 610 512 820" fill="none"/>
+      <!-- Latitude lines -->
+      <ellipse cx="512" cy="610" rx="120" ry="40" fill="none"/>
+      <ellipse cx="512" cy="680" rx="130" ry="50" fill="none"/>
+      <ellipse cx="512" cy="750" rx="115" ry="35" fill="none"/>
+      <!-- Longitude arc -->
+      <path d="M 580 570 Q 630 680 580 790" fill="none"/>
+      <path d="M 444 570 Q 394 680 444 790" fill="none"/>
+    </g>
+  </g>
+
+  <!-- App name hint (subtle, only for reference) -->
+  <text x="512" y="950" font-size="64" font-family="San Francisco, -apple-system, sans-serif" font-weight="600" text-anchor="middle" fill="#FFFFFF" opacity="0.4">
+    Translate
+  </text>
+</svg>

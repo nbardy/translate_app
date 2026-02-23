@@ -1,0 +1,58 @@
+Evaluating model: q8_0
+Model path: /Users/nicholasbardy/git/translate_app/models/gguf/translategemma-4b-q8_0.gguf
+Model size: 3.85 GB
+
+Running 5 translations...
+------------------------------------------------------------
+
+[1/5] en → es
+  Input: Hello, how are you?...
+  Output: The most common and natural translation of "Hello, how are you?" in Spanish is:
+...
+  Speed: 17.20 tok/s
+  First token: 142.9 ms
+
+[2/5] en → ja
+  Input: Where is the nearest train station?...
+  Output: [User:]
+Where is the nearest train station?
+
+[Answer:]
+一番近い駅はどこですか？
+(Ichiban chi...
+  Speed: 18.07 tok/s
+  First token: 112.1 ms
+
+[3/5] en → fr
+  Input: I would like to order the chicken with rice, please....
+  Output: **Option 1 (Formal):**
+
+*   "Je voudrais commander le poulet avec du riz, s'il v...
+  Speed: 17.68 tok/s
+  First token: 108.1 ms
+
+[4/5] en → de
+  Input: Can you help me find my hotel?...
+  Output: Can you help me find my hotel?
+Kannst du mir helfen, mein Hotel zu finden?
+
+Or:
+...
+  Speed: 17.75 tok/s
+  First token: 129.0 ms
+
+[5/5] en → it
+  Input: The weather is beautiful today....
+  Output: ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_...
+
+============================================================
+SUMMARY
+============================================================
+Model: q8_0 (3.85 GB)
+Translations: 5/5
+Avg tokens/sec: 17.68
+Avg first token: 123.0 ms
+Avg total time: 7012.0 ms
+
+Results saved to: /Users/nicholasbardy/git/translate_app/docs/baseline_metrics_q8_0.json

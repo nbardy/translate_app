@@ -1,0 +1,125 @@
+{
+  "model": "q4_0",
+  "model_file": "translategemma-4b-q4_0.gguf",
+  "model_size_gb": 2.2012062668800354,
+  "timestamp": "2026-01-17T03:00:59.173682",
+  "num_translations": 10,
+  "num_errors": 0,
+  "bleu_score": 12.058360022106777,
+  "chrf_score": 38.265100850448555,
+  "avg_tokens_per_sec": 12.352,
+  "avg_prompt_eval_ms": 377.956,
+  "avg_total_time_ms": 7881.069,
+  "results": [
+    {
+      "id": 1,
+      "source": "Hello, how are you?",
+      "source_lang": "en",
+      "target_lang": "es",
+      "reference": "Hola, como estas?",
+      "hypothesis": "Formal: \"¿Hola, cómo está?\" (This is used when speaking to someone older than you, someone you don't know well, or in a professional setting.)",
+      "tokens_per_sec": 13.42,
+      "prompt_eval_ms": 768.5,
+      "total_time_ms": 8230.96
+    },
+    {
+      "id": 2,
+      "source": "Where is the nearest train station?",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "reference": "最寄りの駅はどこですか?",
+      "hypothesis": "1. Most common and natural",
+      "tokens_per_sec": 12.46,
+      "prompt_eval_ms": 440.77,
+      "total_time_ms": 8000.4
+    },
+    {
+      "id": 3,
+      "source": "I would like to order the chicken with rice, please.",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "reference": "Je voudrais commander le poulet avec du riz, s'il vous plait.",
+      "hypothesis": "Option 1 (Most common and polite)",
+      "tokens_per_sec": 12.73,
+      "prompt_eval_ms": 284.97,
+      "total_time_ms": 7837.78
+    },
+    {
+      "id": 4,
+      "source": "Can you help me find my hotel?",
+      "source_lang": "en",
+      "target_lang": "de",
+      "reference": "Konnen Sie mir helfen, mein Hotel zu finden?",
+      "hypothesis": "German: Können Sie mir helfen, mein Hotel zu finden?",
+      "tokens_per_sec": 12.67,
+      "prompt_eval_ms": 367.72,
+      "total_time_ms": 7216.24
+    },
+    {
+      "id": 5,
+      "source": "The weather is beautiful today.",
+      "source_lang": "en",
+      "target_lang": "it",
+      "reference": "Il tempo e bellissimo oggi.",
+      "hypothesis": "The most common and natural translation would be",
+      "tokens_per_sec": 12.34,
+      "prompt_eval_ms": 527.21,
+      "total_time_ms": 7620.29
+    },
+    {
+      "id": 6,
+      "source": "How much does this cost?",
+      "source_lang": "en",
+      "target_lang": "zh",
+      "reference": "这个多少钱?",
+      "hypothesis": "1. Most Common & General",
+      "tokens_per_sec": 13.82,
+      "prompt_eval_ms": 218.24,
+      "total_time_ms": 6882.58
+    },
+    {
+      "id": 7,
+      "source": "Excuse me, I don't understand. Could you speak more slowly?",
+      "source_lang": "en",
+      "target_lang": "pt",
+      "reference": "Desculpe, eu nao entendo. Voce poderia falar mais devagar?",
+      "hypothesis": "Formal: \"Desculpe, não entendo. Você poderia falar mais devagar, por favor?\"",
+      "tokens_per_sec": 9.55,
+      "prompt_eval_ms": 332.85,
+      "total_time_ms": 9301.95
+    },
+    {
+      "id": 8,
+      "source": "I have a reservation under the name Smith.",
+      "source_lang": "en",
+      "target_lang": "es",
+      "reference": "Tengo una reservacion a nombre de Smith.",
+      "hypothesis": "Slightly less formal: \"Tengo una reserva con el nombre de Smith.\" (This is also perfectly acceptable.)",
+      "tokens_per_sec": 9.38,
+      "prompt_eval_ms": 349.86,
+      "total_time_ms": 10189.77
+    },
+    {
+      "id": 9,
+      "source": "Thank you very much for your help!",
+      "source_lang": "en",
+      "target_lang": "ja",
+      "reference": "助けてくれてありがとうございます!",
+      "hypothesis": "1. Most Common & Versatile (Polite)",
+      "tokens_per_sec": 12.45,
+      "prompt_eval_ms": 249.99,
+      "total_time_ms": 7267.83
+    },
+    {
+      "id": 10,
+      "source": "Is there a pharmacy nearby?",
+      "source_lang": "en",
+      "target_lang": "fr",
+      "reference": "Y a-t-il une pharmacie a proximite?",
+      "hypothesis": "Option 1 (Most common and natural)",
+      "tokens_per_sec": 14.7,
+      "prompt_eval_ms": 239.45,
+      "total_time_ms": 6262.89
+    }
+  ]
+}

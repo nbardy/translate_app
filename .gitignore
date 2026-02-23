@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+*.egg-info/
+
+# Models (large files)
+*.mlmodelc
+*.mlpackage
+*.gguf
+*.bin
+models/
+
+# iOS
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+*.ipa
+
+# macOS
+.DS_Store
+*.dSYM/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Cache
+.cache/
+*.cache
+
+# Vendor (cloned repos)
+vendor/
+*.key
+*.safetensors
+*.dylib
+*.a

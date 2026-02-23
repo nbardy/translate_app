@@ -1,0 +1,12 @@
+[0/1] Planning build
+Building for debugging...
+[0/3] Write swift-version--58304C5D6DBC2206.txt
+Build of product 'xcode_tools' complete! (0.20s)
+🔨 Smart Build: TranslationApp
+==================================================
+
+📋 Step 1: Linting...
+✅ Lint passed (or skipped)
+
+🏗️  Step 2: Building for simulator...
+✅ Build succeeded!
